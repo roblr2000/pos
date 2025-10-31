@@ -1,0 +1,6864 @@
+
+  "patients": [
+    {
+      "patientId": "F59497",
+      "name": "ANDERSON, MITCHEL",
+      "location": "A POD",
+      "credit": 20,
+      "maxCreditLimit": 20
+    },
+    {
+      "patientId": "L36744",
+      "name": "ANDERSON, RAYMOND",
+      "location": "GRASSLANDS",
+      "credit": 40,
+      "maxCreditLimit": 40
+    },
+    {
+      "patientId": "L57804",
+      "name": "ARNESON, MICHELLE",
+      "location": "GRASSLANDS",
+      "credit": 40,
+      "maxCreditLimit": 40
+    },
+    {
+      "patientId": "G65930",
+      "name": "AUSO, BASIL",
+      "location": "GROUP HOME",
+      "credit": 25,
+      "maxCreditLimit": 25
+    },
+    {
+      "patientId": "S65634",
+      "name": "BASTIEN SR, DENNIS",
+      "location": "SPRATT",
+      "credit": 40,
+      "maxCreditLimit": 40
+    },
+    {
+      "patientId": "L48591",
+      "name": "BEATTY, CONRAD",
+      "location": "GRASSLANDS",
+      "credit": 40,
+      "maxCreditLimit": 40
+    },
+    {
+      "patientId": "D62117",
+      "name": "BERGMAN, JONAH",
+      "location": "D WING",
+      "credit": 25,
+      "maxCreditLimit": 25
+    },
+    {
+      "patientId": "G63001",
+      "name": "BERRINGTON, BLAKE",
+      "location": "GROUP HOME",
+      "credit": 4.950000000000003,
+      "maxCreditLimit": 40
+    },
+    {
+      "patientId": "E-61657",
+      "name": "BLACK HOOP, MATOINYANKA",
+      "location": "E WING",
+      "credit": 40,
+      "maxCreditLimit": 40
+    },
+    {
+      "patientId": "G66071",
+      "name": "BRADFORD, RHYTHAM",
+      "location": "GROUP HOME",
+      "credit": 25,
+      "maxCreditLimit": 25
+    },
+    {
+      "patientId": "L59753",
+      "name": "BRADSHAW, KARMILLIAN TIFFANY",
+      "location": "GRASSLANDS",
+      "credit": 25,
+      "maxCreditLimit": 25
+    },
+    {
+      "patientId": "L62018",
+      "name": "BROWN, GAIL",
+      "location": "GRASSLANDS",
+      "credit": 40,
+      "maxCreditLimit": 40
+    },
+    {
+      "patientId": "B36907",
+      "name": "BROWN, LESLIE",
+      "location": "B WING",
+      "credit": 40,
+      "maxCreditLimit": 40
+    },
+    {
+      "patientId": "S63327",
+      "name": "CALLAHAN, MICHAEL",
+      "location": "SPRATT",
+      "credit": 40,
+      "maxCreditLimit": 40
+    },
+    {
+      "patientId": "S64565",
+      "name": "CASBEER, MONIQUE",
+      "location": "SPRATT",
+      "credit": 10.42,
+      "maxCreditLimit": 10.42
+    },
+    {
+      "patientId": "B63560",
+      "name": "CATES, JORRI",
+      "location": "BWING",
+      "credit": 34.7,
+      "maxCreditLimit": 40
+    },
+    {
+      "patientId": "L58890",
+      "name": "CHAPMAN OWENS, AIMEE",
+      "location": "GRASSLANDS",
+      "credit": 40,
+      "maxCreditLimit": 40
+    },
+    {
+      "patientId": "G62175",
+      "name": "COLBERT, MATTHEW",
+      "location": "GROUP HOME",
+      "credit": 1.3499999999999963,
+      "maxCreditLimit": 40
+    },
+    {
+      "patientId": "B59929",
+      "name": "CONWAY, JUSTIN",
+      "location": "BWING",
+      "credit": 36.35,
+      "maxCreditLimit": 40
+    },
+    {
+      "patientId": "D62485",
+      "name": "CORCORAN, MARA",
+      "location": "DWING",
+      "credit": 23.75,
+      "maxCreditLimit": 40
+    },
+    {
+      "patientId": "S66183",
+      "name": "CORRAO, SKIP",
+      "location": "SPRATT",
+      "credit": 28,
+      "maxCreditLimit": 28
+    },
+    {
+      "patientId": "G62793",
+      "name": "COURTNAGE, PAMELA",
+      "location": "GROUP HOME",
+      "credit": 21.2,
+      "maxCreditLimit": 25
+    },
+    {
+      "patientId": "D64386",
+      "name": "CRISS, SUSAN",
+      "location": "D-WING",
+      "credit": 23,
+      "maxCreditLimit": 25
+    },
+    {
+      "patientId": "D60288",
+      "name": "CROUCH, JONATHAN",
+      "location": "DWING",
+      "credit": 23.75
+    },
+    {
+      "patientId": "G63825",
+      "name": "CYPHER, JOSHUA",
+      "location": "GROUP HOME",
+      "credit": 25,
+      "maxCreditLimit": 25
+    },
+    {
+      "patientId": "S65633",
+      "name": "DAVIS, TERESA",
+      "location": "SPRATT",
+      "credit": 20
+    },
+    {
+      "patientId": "D63006",
+      "name": "DAWSON, DYLAN",
+      "location": "D WING",
+      "credit": 22.85
+    },
+    {
+      "patientId": "L58691",
+      "name": "DECOTEAU, CHRISTY",
+      "location": "GRASSLANDS",
+      "credit": 40
+    },
+    {
+      "patientId": "D65335",
+      "name": "DEPUY, RACHEL",
+      "location": "DWING",
+      "credit": 23,
+      "maxCreditLimit": 25
+    },
+    {
+      "patientId": "D64435",
+      "name": "DORFMAN, ISAIAH",
+      "location": "DWING",
+      "credit": 25
+    },
+    {
+      "patientId": "L64969",
+      "name": "DOWD, JEFFREY",
+      "location": "GRASSLANDS",
+      "credit": 0.04
+    },
+    {
+      "patientId": "B-66033",
+      "name": "EGGEN, JASON",
+      "location": "B-WING",
+      "credit": 40
+    },
+    {
+      "patientId": "G-65388",
+      "name": "FISHER, MANUEL",
+      "location": "GROUP HOME",
+      "credit": 19.45,
+      "maxCreditLimit": 25
+    },
+    {
+      "patientId": "S-58776",
+      "name": "FLAMOND, ROBERT",
+      "location": "SPRATT",
+      "credit": 11.23
+    },
+    {
+      "patientId": "G-64091",
+      "name": "FOX, CRYSTAL",
+      "location": "GROUP HOME",
+      "credit": 20,
+      "maxCreditLimit": 25,
+      "type": "patients"
+    },
+    {
+      "patientId": "D-65683",
+      "name": "GARDIPE, LEANNAH",
+      "location": "D-WING",
+      "credit": 25
+    },
+    {
+      "patientId": "G-60570",
+      "name": "GIBSON, MATTHEW",
+      "location": "GROUP HOME",
+      "credit": 14.250000000000004,
+      "maxCreditLimit": 40
+    },
+    {
+      "patientId": "D-58952",
+      "name": "GIRARD JR., RICHARD",
+      "location": "D-WING",
+      "credit": 25
+    },
+    {
+      "patientId": "S-31737",
+      "name": "GRUNDHAUSER, DAVID",
+      "location": "SPRATT",
+      "credit": 0.37
+    },
+    {
+      "patientId": "F-64654",
+      "name": "HAMPTON, WILLIAM",
+      "location": "A-POD",
+      "credit": 20
+    },
+    {
+      "patientId": "S-65353",
+      "name": "HANSEN, ARTHUR",
+      "location": "SPRATT",
+      "credit": 40
+    },
+    {
+      "patientId": "B-65933",
+      "name": "HANSEN, ZACHARY",
+      "location": "B-WING",
+      "credit": 40,
+      "maxCreditLimit": 40
+    },
+    {
+      "patientId": "S-36686",
+      "name": "HEBERLEIN, HEATHER",
+      "location": "SPRATT",
+      "credit": 24.750000000000004
+    },
+    {
+      "patientId": "E-61289",
+      "name": "HENRY, ANTHONY",
+      "location": "E-WING",
+      "credit": 40
+    },
+    {
+      "patientId": "G-64749",
+      "name": "HENSON, ZACHARY",
+      "location": "GROUP HOME",
+      "credit": 30.950000000000003,
+      "maxCreditLimit": 40
+    },
+    {
+      "patientId": "G-65015",
+      "name": "HILL, THOMAS",
+      "location": "GROUP HOME",
+      "credit": 14.5,
+      "maxCreditLimit": 25
+    },
+    {
+      "patientId": "S-64060",
+      "name": "HOCKHALTER, THAD",
+      "location": "SPRATT",
+      "credit": 40
+    },
+    {
+      "patientId": "B-36733",
+      "name": "HORN, MERVIN",
+      "location": "B-WING",
+      "credit": 40
+    },
+    {
+      "patientId": "G-62488",
+      "name": "HOSEK, TANNER",
+      "location": "GROUP HOME",
+      "credit": 15.149999999999999,
+      "maxCreditLimit": 25
+    },
+    {
+      "patientId": "D-65481",
+      "name": "HUMPHREYS, JULIE",
+      "location": "D-WING",
+      "credit": 25
+    },
+    {
+      "patientId": "S-65667",
+      "name": "IVEY, WILLIAM",
+      "location": "SPRATT",
+      "credit": 40
+    },
+    {
+      "patientId": "F-59096",
+      "name": "JACKSON, AARON",
+      "location": "B-POD",
+      "credit": 20
+    },
+    {
+      "patientId": "G-65532",
+      "name": "JANZ, ROBERT",
+      "location": "GROUP HOME",
+      "credit": 21.95,
+      "maxCreditLimit": 25
+    },
+    {
+      "patientId": "D-66284",
+      "name": "JARVIS, SAICY",
+      "location": "D-WING",
+      "credit": 25
+    },
+    {
+      "patientId": "F-58868",
+      "name": "JERLA, JEREMY",
+      "location": "B-POD",
+      "credit": 20
+    },
+    {
+      "patientId": "G-58556",
+      "name": "JOHNSTON, EARL",
+      "location": "GROUP HOME",
+      "credit": 20.75,
+      "maxCreditLimit": 40
+    },
+    {
+      "patientId": "D-53540",
+      "name": "KAPLAN, MICHAL",
+      "location": "D-WING",
+      "credit": 25
+    },
+    {
+      "patientId": "D-66092",
+      "name": "KARPIAK, CURTIS",
+      "location": "D-WING",
+      "credit": 18.35
+    },
+    {
+      "patientId": "D-61949",
+      "name": "KEPLER, CHRISTOPHER",
+      "location": "D-WING",
+      "credit": 22.85
+    },
+    {
+      "patientId": "F-65664",
+      "name": "KNEPSHIELD, JONATHAN",
+      "location": "B-POD",
+      "credit": 20
+    },
+    {
+      "patientId": "B-57013",
+      "name": "KOLA, MAX",
+      "location": "B-WING",
+      "credit": 40
+    },
+    {
+      "patientId": "G-59001",
+      "name": "KRUGER, DONALD",
+      "location": "GROUP HOME",
+      "credit": 21.95,
+      "maxCreditLimit": 25
+    },
+    {
+      "patientId": "L-57779",
+      "name": "LENTZ, JEREMY",
+      "location": "GRASSLANDS",
+      "credit": 40
+    },
+    {
+      "patientId": "D-66162",
+      "name": "LESCANTZ, ELIZABETH",
+      "location": "D-WING",
+      "credit": 25
+    },
+    {
+      "patientId": "F-65843",
+      "name": "LOPEZ, ANGEL",
+      "location": "C-POD",
+      "credit": 20
+    },
+    {
+      "patientId": "L-63446",
+      "name": "LUTHER, CHANTEL",
+      "location": "GRASSLANDS",
+      "credit": 40
+    },
+    {
+      "patientId": "F-66294",
+      "name": "MADPLUME, BRANDON",
+      "location": "A-POD",
+      "credit": 20
+    },
+    {
+      "patientId": "G-61937",
+      "name": "MATA, JEREMY",
+      "location": "GROUP HOME",
+      "credit": 17.9,
+      "maxCreditLimit": 40
+    },
+    {
+      "patientId": "F-65859",
+      "name": "MCCLENAHAN, ROBERT",
+      "location": "B-POD",
+      "credit": 20
+    },
+    {
+      "patientId": "D-64910",
+      "name": "MECREDY, JOHN",
+      "location": "D-WING",
+      "credit": 25
+    },
+    {
+      "patientId": "G-65658",
+      "name": "MICONE, DAVID",
+      "location": "GROUP HOME",
+      "credit": 28.900000000000002,
+      "maxCreditLimit": 40
+    },
+    {
+      "patientId": "D-65393",
+      "name": "MIMBS, CYRUS",
+      "location": "D-WING",
+      "credit": 25
+    },
+    {
+      "patientId": "L-64554",
+      "name": "MORRIS, CHRISTOPHER",
+      "location": "GRASSLANDS",
+      "credit": 40,
+      "maxCreditLimit": 50,
+      "type": "patients"
+    },
+    {
+      "patientId": "F-65788",
+      "name": "NESPER, COLE",
+      "location": "B-POD",
+      "credit": 20
+    },
+    {
+      "patientId": "B-54993",
+      "name": "O'CONNOR, CLAUDIA",
+      "location": "B-WING",
+      "credit": 36.95
+    },
+    {
+      "patientId": "L-51695",
+      "name": "OLSON, GERALD",
+      "location": "GRASSLANDS",
+      "credit": 40
+    },
+    {
+      "patientId": "G-64522",
+      "name": "PANIAGUA, JOSHUA",
+      "location": "GROUP HOME",
+      "credit": 22.75,
+      "maxCreditLimit": 40
+    },
+    {
+      "patientId": "D-64962",
+      "name": "PAPIN, BEAU",
+      "location": "D-WING",
+      "credit": 25
+    },
+    {
+      "patientId": "D-65240",
+      "name": "PEDERSON, JORDAN",
+      "location": "D-WING",
+      "credit": 25
+    },
+    {
+      "patientId": "B-63675",
+      "name": "PELTIER, ANGEL",
+      "location": "B-WING",
+      "credit": 33.75
+    },
+    {
+      "patientId": "L-65429",
+      "name": "PELTIER, HARRIET",
+      "location": "GRASSLANDS",
+      "credit": 40
+    },
+    {
+      "patientId": "G-62219",
+      "name": "PERRY, TYLER",
+      "location": "GROUP HOME",
+      "credit": 2.549999999999999,
+      "maxCreditLimit": 25
+    },
+    {
+      "patientId": "S-62676",
+      "name": "PETERSEN, MICHAEL",
+      "location": "SPRATT",
+      "credit": 40
+    },
+    {
+      "patientId": "F-66273",
+      "name": "PETERSON, NELS",
+      "location": "B-POD",
+      "credit": 20
+    },
+    {
+      "patientId": "G-56803",
+      "name": "PRICE, ROBERT",
+      "location": "GROUP HOME",
+      "credit": 23.150000000000002,
+      "maxCreditLimit": 40
+    },
+    {
+      "patientId": "D-65351",
+      "name": "PROVENZA, JOHN",
+      "location": "D-WING",
+      "credit": 25
+    },
+    {
+      "patientId": "B-62470",
+      "name": "RHEA, BEVERLY",
+      "location": "B-WING",
+      "credit": 40
+    },
+    {
+      "patientId": "G-64100",
+      "name": "ROESLEIN, DUSTIN",
+      "location": "GROUP HOME",
+      "credit": 1.3000000000000007,
+      "maxCreditLimit": 25
+    },
+    {
+      "patientId": "S-65819",
+      "name": "ROGERS, GREGORY",
+      "location": "SPRATT",
+      "credit": 20
+    },
+    {
+      "patientId": "B-45492",
+      "name": "ROSE, DANINE",
+      "location": "B-WING",
+      "credit": 40
+    },
+    {
+      "patientId": "F-66283",
+      "name": "ROSS, SEAN",
+      "location": "A-POD",
+      "credit": 3
+    },
+    {
+      "patientId": "F-65620",
+      "name": "ROUFLEY, THOMAS",
+      "location": "A-POD",
+      "credit": 4.6
+    },
+    {
+      "patientId": "G-60581",
+      "name": "RUDE, PAUL",
+      "location": "GROUP HOME",
+      "credit": 12.350000000000001,
+      "maxCreditLimit": 25
+    },
+    {
+      "patientId": "S-65802",
+      "name": "SACHS, BECKY",
+      "location": "SPRATT",
+      "credit": 0.25
+    },
+    {
+      "patientId": "D-62580",
+      "name": "SALINAS, JAVIER",
+      "location": "D-WING",
+      "credit": 23
+    },
+    {
+      "patientId": "D-63618",
+      "name": "SCHLEPP, STEVEN",
+      "location": "D-WING",
+      "credit": 25
+    },
+    {
+      "patientId": "F-64528",
+      "name": "SKINNER, STEVEN",
+      "location": "A-POD",
+      "credit": 1.8499999999999979
+    },
+    {
+      "patientId": "B-52178",
+      "name": "SMALL, DONNA",
+      "location": "B-WING",
+      "credit": 40
+    },
+    {
+      "patientId": "L-53291",
+      "name": "SMITH, VAUGHN",
+      "location": "GRASSLANDS",
+      "credit": 10.1
+    },
+    {
+      "patientId": "D-57746",
+      "name": "SPENCER, TIMOTHY",
+      "location": "D-WING",
+      "credit": 25
+    },
+    {
+      "patientId": "B-62645",
+      "name": "SPOTTED EAGLE, ELVEDA",
+      "location": "B-WING",
+      "credit": 0.32
+    },
+    {
+      "patientId": "F-65167",
+      "name": "STEINHOFF, ALTON",
+      "location": "A-POD",
+      "credit": 20
+    },
+    {
+      "patientId": "S-48985",
+      "name": "STRONG, TIMOTHY",
+      "location": "SPRATT",
+      "credit": 27.749999999999993
+    },
+    {
+      "patientId": "B-59366",
+      "name": "SWANSON, FAITH",
+      "location": "B-WING",
+      "credit": 40
+    },
+    {
+      "patientId": "G-64928",
+      "name": "SZOMBATHY, HELMUTH",
+      "location": "GROUP HOME",
+      "credit": 2.6999999999999993,
+      "maxCreditLimit": 35
+    },
+    {
+      "patientId": "B-64159",
+      "name": "TATE, JOHNATHAN",
+      "location": "B-WING",
+      "credit": 40
+    },
+    {
+      "patientId": "D-65355",
+      "name": "THIBEAULT, CLAY",
+      "location": "D-WING",
+      "credit": 25
+    },
+    {
+      "patientId": "D-65146",
+      "name": "THONNEY-WAHL, SKYLER",
+      "location": "D-WING",
+      "credit": 25
+    },
+    {
+      "patientId": "D-63157",
+      "name": "TOMBRINK, DANIEL",
+      "location": "D-WING",
+      "credit": 25
+    },
+    {
+      "patientId": "G-37415",
+      "name": "TRACY, PATRICK",
+      "location": "GROUP HOME",
+      "credit": 27.8,
+      "maxCreditLimit": 40
+    },
+    {
+      "patientId": "D-65463",
+      "name": "VADHEIM, MALIK",
+      "location": "D-WING",
+      "credit": 25
+    },
+    {
+      "patientId": "D-56970",
+      "name": "WALKER, THERESA",
+      "location": "D-WING",
+      "credit": 23
+    },
+    {
+      "patientId": "F-57848",
+      "name": "WATKINS, ANDREW",
+      "location": "B-POD",
+      "credit": 20
+    },
+    {
+      "patientId": "F-60093",
+      "name": "WHITE, CHARLES",
+      "location": "B-POD",
+      "credit": 20
+    },
+    {
+      "patientId": "D-62074",
+      "name": "WILLIAMS, BRADLEY",
+      "location": "D-WING",
+      "credit": 20
+    },
+    {
+      "patientId": "E-63757",
+      "name": "WILLIAMS, TREVOR",
+      "location": "D-WING",
+      "credit": 40
+    },
+    {
+      "patientId": "L-56718",
+      "name": "WILLIS, TRINA",
+      "location": "GRASSLANDS",
+      "credit": 40
+    },
+    {
+      "patientId": "L-59805",
+      "name": "WINGER, MICHAEL",
+      "location": "GRASSLANDS",
+      "credit": 9.5
+    },
+    {
+      "patientId": "S-65886",
+      "name": "WOLF, ROGER",
+      "location": "SPRATT",
+      "credit": 10
+    },
+    {
+      "patientId": "G-64288",
+      "name": "WRIGHT, NANCY",
+      "location": "GROUP HOME",
+      "credit": 8.250000000000004,
+      "maxCreditLimit": 25
+    },
+    {
+      "patientId": "F-66314",
+      "name": "BURTOSKY, JAKE",
+      "location": "A POD",
+      "credit": 20,
+      "maxCreditLimit": 20
+    },
+    {
+      "patientId": "F-61310",
+      "name": "DUMONTIER JR., STEVEN L.",
+      "location": "A-POD",
+      "credit": 20
+    },
+    {
+      "patientId": "F-62842",
+      "name": "KIRKPATRICK, BRENT",
+      "location": "A-POD",
+      "credit": 20
+    },
+    {
+      "patientId": "F-66310",
+      "name": "LARA, JUSTIN",
+      "location": "A-POD",
+      "credit": 20
+    },
+    {
+      "patientId": "F-63314",
+      "name": "RUSSELL, CLAYTON",
+      "location": "B-POD",
+      "credit": 20
+    },
+    {
+      "patientId": "F-62327",
+      "name": "LEETCH, DUSTY",
+      "location": "A-POD",
+      "credit": 7.74
+    },
+    {
+      "patientId": "F-66298",
+      "name": "AUSTIN, CHRISTOPHER",
+      "location": "B POD",
+      "credit": 20,
+      "maxCreditLimit": 20
+    },
+    {
+      "patientId": "F-66317",
+      "name": "ALBRECHT, CHRISTOPHER",
+      "location": "B POD",
+      "credit": 20,
+      "maxCreditLimit": 20
+    },
+    {
+      "patientId": "F-64347",
+      "name": "MOON, BROOK",
+      "location": "C-POD",
+      "credit": 20
+    },
+    {
+      "patientId": "G64377",
+      "name": "BORCHARDT ROBERTSON, MICHAEL",
+      "location": "GROUP HOME",
+      "credit": 40,
+      "maxCreditLimit": 40
+    },
+    {
+      "patientId": "G64091",
+      "name": "CRYSTAL FOX",
+      "location": "GROUP HOME",
+      "credit": 25,
+      "maxCreditLimit": 25
+    },
+    {
+      "patientId": "L64554",
+      "name": "MORRIS, CHRISTOPHER",
+      "location": "GRASSLANDS",
+      "credit": 40,
+      "maxCreditLimit": 40,
+      "type": "patients"
+    }
+  ],
+  "products": [
+    {
+      "id": "040000422082",
+      "name": "3 MUSKETEERS",
+      "price": 1.8,
+      "stock": 36,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "078000012804",
+      "name": "7 UP",
+      "price": 1.25,
+      "stock": 23,
+      "category": "Food",
+      "distributor": "Harrington's Bottling",
+      "vendorPrice": 0,
+      "caseSize": 24
+    },
+    {
+      "id": "078000052886",
+      "name": "A&W ROOT BEER",
+      "price": 1.25,
+      "stock": 24,
+      "category": "Beverage",
+      "distributor": "Harrington's Bottling",
+      "caseSize": 24,
+      "vendorPrice": 0
+    },
+    {
+      "id": "01284332",
+      "name": "AA BATTERIES SOLD 4 AT A TIME",
+      "price": 1,
+      "stock": 182,
+      "category": "Personal Care"
+    },
+    {
+      "id": "813694026658",
+      "name": "BAI BLUEBERRY",
+      "price": 2.45,
+      "stock": 8,
+      "category": "Beverage",
+      "distributor": "Harrington's Bottling"
+    },
+    {
+      "id": "813694026719",
+      "name": "BAI COCONUT",
+      "price": 2.45,
+      "stock": 13,
+      "category": "Beverage",
+      "distributor": "Harrington's Bottling",
+      "caseSize": 12,
+      "vendorPrice": 0
+    },
+    {
+      "id": "813694026887",
+      "name": "BAI COSTA RICA CLEMENTINE",
+      "price": 2.45,
+      "stock": 6,
+      "category": "Beverage",
+      "distributor": "Harrington's Bottling"
+    },
+    {
+      "id": "813694026696",
+      "name": "BAI WATERMELOM",
+      "price": 2.45,
+      "stock": 8,
+      "category": "Beverage",
+      "distributor": "Harrington's Bottling"
+    },
+    {
+      "id": "071117277500",
+      "name": "BEAN/CHEESE BUR.",
+      "price": 1.75,
+      "stock": 1,
+      "category": "Food",
+      "distributor": "Butte Produce"
+    },
+    {
+      "id": "071117011456",
+      "name": "BEEF BEAN BUR.",
+      "price": 2,
+      "stock": 21,
+      "category": "Food",
+      "distributor": "Butte Produce"
+    },
+    {
+      "id": "041570110232",
+      "name": "BLUE DIAMOND LIGHTLY SALTED ALMONDS",
+      "price": 1.35,
+      "stock": 12,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "vendorPrice": null
+    },
+    {
+      "id": "041570055762",
+      "name": "BLUE DIAMOND S/V ALMONDS",
+      "price": 1.35,
+      "stock": 5,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "041570051795",
+      "name": "BLUE DIAMOND SMOKEHOUSE ALMONDS",
+      "price": 1.35,
+      "stock": 10,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "041570110539",
+      "name": "BLUE DIAMOND SRIRACHA ALMONDS",
+      "price": 1.35,
+      "stock": 14,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "858176002508",
+      "name": "BODY ARMOR BLUEBERRY POM.",
+      "price": 2,
+      "stock": 19,
+      "category": "Beverage",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "810113830216",
+      "name": "BODY ARMOR DRAGON BERRY",
+      "price": 2,
+      "stock": 23,
+      "category": "Beverage",
+      "distributor": "Mile High Beverages"
+    },
+    {
+      "id": "810113831305",
+      "name": "BODY ARMOR LEMON LIME",
+      "price": 2,
+      "stock": 29,
+      "category": "Food",
+      "distributor": "Mile High Beverages"
+    },
+    {
+      "id": "858176002485",
+      "name": "BODY ARMOR ORANGE CLEM",
+      "price": 2,
+      "stock": 24,
+      "category": "Food",
+      "distributor": "Mile High Beverages"
+    },
+    {
+      "id": "858176002270",
+      "name": "BODY ARMOR PEACH MANGO",
+      "price": 2,
+      "stock": 4,
+      "category": "Beverage",
+      "distributor": "Mile High Beverages"
+    },
+    {
+      "id": "099900100873",
+      "name": "BUTTERFINGER",
+      "price": 1.8,
+      "stock": 2,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "722252101204",
+      "name": "CLIF CRUNCHY PB",
+      "price": 2.5,
+      "stock": 11,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "722252160195",
+      "name": "CLIF PEANUT BUTTER BANANA",
+      "price": 2.5,
+      "stock": 13,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "vendorPrice": null,
+      "caseSize": 1
+    },
+    {
+      "id": "722252161093",
+      "name": "CLIF WHITE CHOC. MAC. NUT",
+      "price": 2.5,
+      "stock": 5,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "099900908363",
+      "name": "CRUNCH",
+      "price": 1.8,
+      "stock": 18,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "810112515442",
+      "name": "DEODORANT",
+      "price": 2,
+      "stock": 6,
+      "category": "Personal Care",
+      "distributor": "Dollar Tree"
+    },
+    {
+      "id": "012000182181",
+      "name": "DIET PEPSI",
+      "price": 1.25,
+      "stock": 41,
+      "category": "Beverage",
+      "distributor": "Harrington's Bottling",
+      "caseSize": 24,
+      "vendorPrice": null
+    },
+    {
+      "id": "040000459859",
+      "name": "DOVE DARK CHOCO",
+      "price": 1.8,
+      "stock": 108,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "vendorPrice": null
+    },
+    {
+      "id": "049508251774",
+      "name": "EVERYTHING PRETZEL",
+      "price": 1.7,
+      "stock": 7,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "038093336850",
+      "name": "GIANT BACON RANCH SEEDS",
+      "price": 2.2,
+      "stock": 3,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "02284004",
+      "name": "extra Winter fresh gum",
+      "price": 1.8,
+      "stock": 10,
+      "category": "Food",
+      "distributor": "Walmart",
+      "vendorPrice": null
+    },
+    {
+      "id": "046838074394",
+      "name": "HEADPHONES",
+      "price": 9.95,
+      "stock": 17,
+      "category": "Personal Care"
+    },
+    {
+      "id": "03424500",
+      "name": "HERSHEY DARK",
+      "price": 1.8,
+      "stock": 50,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "vendorPrice": null
+    },
+    {
+      "id": "03424005",
+      "name": "HERSHEY MILK.CHOCOLATE",
+      "price": 1.8,
+      "stock": 51,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "vendorPrice": null
+    },
+    {
+      "id": "017082889638",
+      "name": "JACK LINKS ORIGINAL",
+      "price": 2.6,
+      "stock": 42,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "vendorPrice": null
+    },
+    {
+      "id": "017082889690",
+      "name": "JACK LINKS PEPP.",
+      "price": 1.6,
+      "stock": 4,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "vendorPrice": null
+    },
+    {
+      "id": "084114112484",
+      "name": "KETTLE CHIPS DILL PICKLE",
+      "price": 1.6,
+      "stock": 6,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "vendorPrice": null
+    },
+    {
+      "id": "084114115881",
+      "name": "KETTLE CHIPS JALAPENO",
+      "price": 1.6,
+      "stock": 11,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "vendorPrice": null
+    },
+    {
+      "id": "02243405",
+      "name": "LIFE SAVER 5 FLAVOR",
+      "price": 1.2,
+      "stock": 36,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "vendorPrice": null
+    },
+    {
+      "id": "01922101",
+      "name": "LIFE SAVER BUTTER RUM",
+      "price": 1.2,
+      "stock": 44,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "vendorPrice": null
+    },
+    {
+      "id": "073390000165",
+      "name": "MENTOS FRUIT",
+      "price": 1.5,
+      "stock": 0,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "vendorPrice": null,
+      "unitsPerCase": 1,
+      "caseSize": 1
+    },
+    {
+      "id": "073390001834",
+      "name": "MENTOS GREEN APPLE",
+      "price": 1.5,
+      "stock": 0,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "vendorPrice": null,
+      "unitsPerCase": 1,
+      "caseSize": 1
+    },
+    {
+      "id": "073390026424",
+      "name": "MENTOS RAINBOW",
+      "price": 1.5,
+      "stock": 0,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "vendorPrice": null,
+      "unitsPerCase": 1,
+      "caseSize": 1
+    },
+    {
+      "id": "605924454290",
+      "name": "MONTANA TREASURE HUCKLEBERRY",
+      "price": 1.25,
+      "stock": 14,
+      "category": "Beverage",
+      "distributor": "Harrington's Bottling"
+    },
+    {
+      "id": "605924454269",
+      "name": "MONTANA TREASURE LEMON LIME",
+      "price": 1.25,
+      "stock": 21,
+      "category": "Beverage",
+      "distributor": "Harrington's Bottling"
+    },
+    {
+      "id": "605924454252",
+      "name": "MONTANA TREASURE VERY BERRY",
+      "price": 1.25,
+      "stock": 28,
+      "category": "Food",
+      "distributor": "Harrington's Bottling"
+    },
+    {
+      "id": "605924454306",
+      "name": "MONTANATREASURE GRAPE",
+      "price": 1.25,
+      "stock": 24,
+      "category": "Beverage",
+      "distributor": "Harrington's Bottling",
+      "caseSize": 12,
+      "vendorPrice": 0
+    },
+    {
+      "id": "605924454283",
+      "name": "MONTNA TREASURE CHERRY",
+      "price": 1.25,
+      "stock": 9,
+      "category": "Food",
+      "distributor": "Harrington's Bottling",
+      "caseSize": 12,
+      "vendorPrice": 0
+    },
+    {
+      "id": "012000011504",
+      "name": "MOUNTAIN DEW",
+      "price": 1.25,
+      "stock": 67,
+      "category": "Beverage",
+      "distributor": "Harrington's Bottling"
+    },
+    {
+      "id": "012000011535",
+      "name": "PEPSI",
+      "price": 1.25,
+      "stock": 82,
+      "category": "Food",
+      "distributor": "Harrington's Bottling",
+      "caseSize": 72,
+      "vendorPrice": 0
+    },
+    {
+      "id": "014113913447",
+      "name": "PISTACHIOS NUTS",
+      "price": 1.75,
+      "stock": 0,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "029000022157",
+      "name": "PLANTER HEAT NUTS",
+      "price": 0.5,
+      "stock": 37,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "vendorPrice": null
+    },
+    {
+      "id": "029000022133",
+      "name": "PLANTERS HONEY R. NUTS",
+      "price": 0.5,
+      "stock": 24,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "vendorPrice": null
+    },
+    {
+      "id": "029000022119",
+      "name": "PLANTERS SALTED NUTS",
+      "price": 0.5,
+      "stock": 30,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "vendorPrice": null
+    },
+    {
+      "id": "029000074460",
+      "name": "PLANTERS TRAIL MIX",
+      "price": 1.75,
+      "stock": 8,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "049000050752",
+      "name": "POWERADE BLUE",
+      "price": 1.5,
+      "stock": 38,
+      "category": "Beverage",
+      "distributor": "Mile High Beverages"
+    },
+    {
+      "id": "049000050745",
+      "name": "POWERADE PURPLE",
+      "price": 1.5,
+      "stock": 28,
+      "category": "Beverage",
+      "distributor": "Mile High Beverages"
+    },
+    {
+      "id": "04900005643",
+      "name": "POWERADE RED",
+      "price": 1.5,
+      "stock": 14,
+      "category": "Beverage",
+      "distributor": "Mile High Beverages"
+    },
+    {
+      "id": "049508007319",
+      "name": "PRETZEL BUFFALO WING ",
+      "price": 1.7,
+      "stock": 1,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "088908375024",
+      "name": "PUZZLE BOOK",
+      "price": 1.5,
+      "stock": 8,
+      "category": "Personal Care",
+      "distributor": "Dollar Tree"
+    },
+    {
+      "id": "888849000456",
+      "name": "QUEST CHO. PB",
+      "price": 2.9,
+      "stock": 3,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "888849005994",
+      "name": "QUEST CHOCOLATE CHIP COOKIE",
+      "price": 2.9,
+      "stock": 8,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "888849000005",
+      "name": "Quest Cookies and Cream",
+      "price": 2.9,
+      "stock": 2,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "888849000234",
+      "name": "Quest Double Chocolate",
+      "price": 2.9,
+      "stock": 2,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "888849006038",
+      "name": "QUEST PB COOKIE",
+      "price": 2.9,
+      "stock": 5,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "888849000210",
+      "name": "QUEST WHITE CHO RAS.",
+      "price": 2.9,
+      "stock": 0,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "03424801",
+      "name": "REESEES PIECES",
+      "price": 1.8,
+      "stock": 7,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "03400500",
+      "name": "REESES NUTRAGEOUS",
+      "price": 1.8,
+      "stock": 2,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "03415201",
+      "name": "REESES STICK",
+      "price": 1.8,
+      "stock": 2,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "vendorPrice": null,
+      "caseSize": 1
+    },
+    {
+      "id": "03438600",
+      "name": "REESES TAKE 5",
+      "price": 1.8,
+      "stock": 1,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "vendorPrice": null,
+      "caseSize": 1
+    },
+    {
+      "id": "815195014677",
+      "name": "SHAMPOO",
+      "price": 1.65,
+      "stock": 22,
+      "category": "Personal Care",
+      "distributor": "Dollar Tree"
+    },
+    {
+      "id": "04010508",
+      "name": "SNICKER  W. ALMONDS",
+      "price": 1.8,
+      "stock": 24,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "vendorPrice": null
+    },
+    {
+      "id": "040000424314",
+      "name": "SNICKERS",
+      "price": 1.8,
+      "stock": 48,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "vendorPrice": null,
+      "unitsPerCase": 1
+    },
+    {
+      "id": "078000113884",
+      "name": "SUNKIST",
+      "price": 1.2,
+      "stock": 29,
+      "category": "Beverage",
+      "distributor": "Harrington's Bottling"
+    },
+    {
+      "id": "051943244235",
+      "name": "TILLAMOOK HUNTERS S.",
+      "price": 1.7,
+      "stock": 27,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "051943700809",
+      "name": "TILLAMOOK PEP.",
+      "price": 1.7,
+      "stock": 28,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "vendorPrice": null
+    },
+    {
+      "id": "072180635273",
+      "name": "TONY PIZZA",
+      "price": 2.45,
+      "stock": 27,
+      "category": "Food",
+      "distributor": "Butte Produce"
+    },
+    {
+      "id": "01284536",
+      "name": "TRIPLE A BATTERIES SOLD 4 AT A TIME",
+      "price": 1,
+      "stock": 53,
+      "category": "Personal Care"
+    },
+    {
+      "id": "040000004356",
+      "name": "TWIX",
+      "price": 1.8,
+      "stock": 17,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "051000138019",
+      "name": "V-8 SPICY",
+      "price": 2.1,
+      "stock": 9,
+      "category": "Beverage",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "786162002983",
+      "name": "VITAMIN WATER RISE",
+      "price": 2.15,
+      "stock": 22,
+      "category": "Beverage",
+      "distributor": "Mile High Beverages"
+    },
+    {
+      "id": "786162002969",
+      "name": "VITAMIN WATER XXX",
+      "price": 2.15,
+      "stock": 12,
+      "category": "Beverage",
+      "distributor": "Mile High Beverages"
+    },
+    {
+      "id": "079611821069",
+      "name": "WATCH",
+      "price": 14.5,
+      "stock": 4,
+      "category": "Food",
+      "distributor": "Walmart"
+    },
+    {
+      "id": "012345678905",
+      "name": "Coffee or Tea",
+      "price": 3.5,
+      "stock": 997,
+      "category": "Beverage",
+      "distributor": "Walmart"
+    },
+    {
+      "id": "051000138033",
+      "name": "V-8 orig.",
+      "price": 2.1,
+      "stock": 14,
+      "category": "Beverage",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "024576886325",
+      "name": "HAIR TIE",
+      "price": 1.25,
+      "stock": 56,
+      "category": "Personal Care",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "012345678912",
+      "name": "Coffee/ Donut",
+      "price": 5,
+      "stock": 998,
+      "category": "Food",
+      "distributor": "Walmart"
+    },
+    {
+      "id": "012345678929",
+      "name": "Donut",
+      "price": 1.5,
+      "stock": 1000,
+      "category": "Food",
+      "distributor": "Walmart"
+    },
+    {
+      "id": "012345678943",
+      "name": "Poptart",
+      "price": 2,
+      "stock": 8,
+      "category": "Food",
+      "distributor": "Walmart",
+      "vendorPrice": null,
+      "caseSize": 1
+    },
+    {
+      "id": "012345678967",
+      "name": "Hot Cocoa / Italian Soda",
+      "price": 2.5,
+      "stock": 1006,
+      "category": "Food",
+      "distributor": "Walmart",
+      "vendorPrice": 4.99
+    },
+    {
+      "name": "sock",
+      "price": 0.5,
+      "id": "misc_1761587616852",
+      "category": "Miscellaneous"
+    },
+    {
+      "id": "02284509",
+      "name": "extra bub gum",
+      "price": 1.8,
+      "vendorPrice": null,
+      "stock": 20,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "022000292780",
+      "name": "extra pink lemonade",
+      "price": 1.8,
+      "vendorPrice": null,
+      "stock": 20,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "02289805",
+      "name": "extra polar ice",
+      "price": 1.8,
+      "vendorPrice": null,
+      "stock": 20,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "02289902",
+      "name": "extra spearmint",
+      "price": 1.8,
+      "vendorPrice": null,
+      "stock": 10,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "02283801",
+      "name": "extra watermelon gum",
+      "price": 1.8,
+      "vendorPrice": null,
+      "stock": 19,
+      "category": "Food",
+      "distributor": "Walmart"
+    },
+    {
+      "id": "03424102",
+      "name": "Hershey almonds",
+      "price": 1.8,
+      "vendorPrice": null,
+      "stock": 36,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "073390000141",
+      "name": "MINTOS-CINN.",
+      "price": 1.5,
+      "vendorPrice": null,
+      "stock": 20,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "unitsPerCase": 1,
+      "caseSize": 1
+    },
+    {
+      "id": "040000422068",
+      "name": "MILKYWAY",
+      "price": 1.8,
+      "vendorPrice": null,
+      "stock": 36,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "unitsPerCase": 1
+    },
+    {
+      "id": "072554001604",
+      "name": "test product",
+      "price": 5,
+      "vendorPrice": null,
+      "stock": 34,
+      "category": "Food",
+      "distributor": "Walmart",
+      "unitsPerCase": 1
+    },
+    {
+      "id": "470203000204",
+      "name": "test gum",
+      "price": 1,
+      "vendorPrice": 0,
+      "stock": 23,
+      "category": "Food",
+      "distributor": "Butte Produce",
+      "unitsPerCase": 1,
+      "caseSize": 11
+    },
+    {
+      "id": "03444009",
+      "name": "REESES P CUP",
+      "price": 1.8,
+      "vendorPrice": null,
+      "stock": 36,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "049508252139",
+      "name": "PRETZELS-HONEY MUSTARD",
+      "price": 1.7,
+      "vendorPrice": null,
+      "stock": 6,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "016000145238",
+      "name": "GARDETTOS",
+      "price": 3.5,
+      "vendorPrice": null,
+      "stock": 7,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "024100114238",
+      "name": "CHEEZIT SNAPPED DC.",
+      "price": 2.5,
+      "vendorPrice": null,
+      "stock": 6,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "024100114627",
+      "name": "CHEEZIT-S-C",
+      "price": 2.5,
+      "vendorPrice": null,
+      "stock": 6,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "077975028049",
+      "name": "VEGGIE CRISP",
+      "price": 1.45,
+      "vendorPrice": null,
+      "stock": 16,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "084114033338",
+      "name": "KETTLE CHIPS -S/V",
+      "price": 1.6,
+      "vendorPrice": null,
+      "stock": 6,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "084114033703",
+      "name": "KETTLECHIPS- HONEY DIJON",
+      "price": 1.6,
+      "vendorPrice": null,
+      "stock": 6,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "084114115447",
+      "name": "KETTLE CHIPS-BBQ",
+      "price": 1.6,
+      "vendorPrice": null,
+      "stock": 5,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "840229303625",
+      "name": "BUILT-BROWNIE",
+      "price": 2.7,
+      "vendorPrice": null,
+      "stock": 12,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "840229300372",
+      "name": "BUILT-COCONUT",
+      "price": 2.7,
+      "vendorPrice": null,
+      "stock": 12,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "888849005956",
+      "name": "QUEST-B.D. CAKE",
+      "price": 2.9,
+      "vendorPrice": null,
+      "stock": 11,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "888849000012",
+      "name": "QUEST -C.C. COOKIE DOUGH",
+      "price": 2.9,
+      "vendorPrice": null,
+      "stock": 12,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "888849011308",
+      "name": "QUEST P.B. CUPS",
+      "price": 2.9,
+      "vendorPrice": null,
+      "stock": 23,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "022000005144",
+      "name": "5 RAIN GUM",
+      "price": 2.3,
+      "vendorPrice": null,
+      "stock": 25,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "caseSize": 1
+    },
+    {
+      "id": "051943144245",
+      "name": "TILAMOOK JAL. JERKY",
+      "price": 1.7,
+      "vendorPrice": null,
+      "stock": 23,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "017082889669",
+      "name": "JACK LINKS TERIYAKI",
+      "price": 2.6,
+      "vendorPrice": null,
+      "stock": 22,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "026200463780",
+      "name": "DAVID PUMKIN SEEDS",
+      "price": 4.3,
+      "vendorPrice": null,
+      "stock": 10,
+      "category": "Food",
+      "distributor": "Sheehan Majestic",
+      "caseSize": 1
+    },
+    {
+      "id": "041570052303",
+      "name": "BLUE DIAMOND WASOBI/SOY ALMONDS",
+      "price": 1.35,
+      "vendorPrice": null,
+      "stock": 24,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    },
+    {
+      "id": "029000075399",
+      "name": "PLANTERS HONEY CASHEWS",
+      "price": 1.5,
+      "vendorPrice": null,
+      "stock": 18,
+      "category": "Food",
+      "distributor": "Sheehan Majestic"
+    }
+  ],
+  "sales": [
+    {
+      "timestamp": "2025-10-27T14:29:42.589Z",
+      "items": [
+        {
+          "id": "03424005",
+          "name": "HERSHEY MILK.CHOCOLATE",
+          "price": 1.8,
+          "stock": 18,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 37,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 3.05,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761575382589",
+      "patientName": "BASTIEN SR., DENNIS",
+      "patientId": "S-65634"
+    },
+    {
+      "timestamp": "2025-10-27T14:30:15.214Z",
+      "items": [
+        {
+          "id": "040000459859",
+          "name": "DOVE DARK CHOCO",
+          "price": 1.8,
+          "stock": 4,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "012000182181",
+          "name": "DIET PEPSI",
+          "price": 1.25,
+          "stock": 36,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 3.05,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761575415214",
+      "patientName": "HEBERLEIN, HEATHER",
+      "patientId": "S-36686"
+    },
+    {
+      "timestamp": "2025-10-27T14:30:37.089Z",
+      "items": [
+        {
+          "id": "040000459859",
+          "name": "DOVE DARK CHOCO",
+          "price": 1.8,
+          "stock": 3,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 1.8,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761575437089",
+      "patientName": "CALLAHAN, MICHAEL",
+      "patientId": "S-63327"
+    },
+    {
+      "timestamp": "2025-10-27T14:31:17.481Z",
+      "items": [
+        {
+          "id": "01922101",
+          "name": "LIFE SAVER BUTTER RUM",
+          "price": 1.2,
+          "stock": 7,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "012000011504",
+          "name": "MOUNTAIN DEW",
+          "price": 1.25,
+          "stock": 80,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 2.45,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761575477481",
+      "patientName": "STRONG, TIMOTHY",
+      "patientId": "S-48985"
+    },
+    {
+      "timestamp": "2025-10-27T14:33:45.909Z",
+      "items": [
+        {
+          "id": "605924454290",
+          "name": "MONTANA TREASURE HUCKLEBERRY",
+          "price": 1.25,
+          "stock": 19,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 1.25,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761575625909",
+      "patientName": "CORCORAN, MARA",
+      "patientId": "D-62485"
+    },
+    {
+      "timestamp": "2025-10-27T14:34:11.845Z",
+      "items": [
+        {
+          "id": "810113830216",
+          "name": "BODY ARMOR DRAGON BERRY",
+          "price": 2,
+          "stock": 26,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        }
+      ],
+      "total": 2,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761575651845",
+      "patientName": "CRISS, SUSAN",
+      "patientId": "D-64386"
+    },
+    {
+      "timestamp": "2025-10-27T14:34:38.521Z",
+      "items": [
+        {
+          "id": "605924454290",
+          "name": "MONTANA TREASURE HUCKLEBERRY",
+          "price": 1.25,
+          "stock": 18,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 1.25,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761575678521",
+      "patientName": "CROUCH, JONATHAN",
+      "patientId": "D-60288"
+    },
+    {
+      "timestamp": "2025-10-27T14:35:13.224Z",
+      "items": [
+        {
+          "id": "786162002983",
+          "name": "VITAMIN WATER RISE",
+          "price": 2.15,
+          "stock": 23,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        }
+      ],
+      "total": 2.15,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761575713224",
+      "patientName": "DAWSON, DYLAN",
+      "patientId": "D-63006"
+    },
+    {
+      "timestamp": "2025-10-27T14:35:37.445Z",
+      "items": [
+        {
+          "id": "858176002270",
+          "name": "BODY ARMOR PEACH MANGO",
+          "price": 2,
+          "stock": 12,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        }
+      ],
+      "total": 2,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761575737445",
+      "patientName": "DEPUY, RACHEL",
+      "patientId": "D-65335"
+    },
+    {
+      "timestamp": "2025-10-27T14:36:05.989Z",
+      "items": [
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 36,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 1.25,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761575765989",
+      "patientName": "KEPLER, CHRISTOPHER",
+      "patientId": "D-61949"
+    },
+    {
+      "timestamp": "2025-10-27T14:38:26.517Z",
+      "items": [
+        {
+          "id": "813694026696",
+          "name": "BAI WATERMELOM",
+          "price": 2.45,
+          "stock": 10,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "084114112484",
+          "name": "KETTLE CHIPS DILL PICKLE",
+          "price": 1.6,
+          "stock": 2,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 4.050000000000001,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761575906517",
+      "patientName": "COLBERT, MATTHEW",
+      "patientId": "G-62175"
+    },
+    {
+      "timestamp": "2025-10-27T15:34:29.484Z",
+      "items": [
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 35,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "04010508",
+          "name": "SNICKER  W. ALMONDS",
+          "price": 1.8,
+          "stock": 3,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 3.05,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761579269484",
+      "patientName": "MICONE, DAVID",
+      "patientId": "G-65658"
+    },
+    {
+      "timestamp": "2025-10-27T15:35:27.986Z",
+      "items": [
+        {
+          "id": "813694026658",
+          "name": "BAI BLUEBERRY",
+          "price": 2.45,
+          "stock": 9,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "858176002270",
+          "name": "BODY ARMOR PEACH MANGO",
+          "price": 2,
+          "stock": 10,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "858176002270",
+          "name": "BODY ARMOR PEACH MANGO",
+          "price": 2,
+          "stock": 10,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "888849000456",
+          "name": "QUEST CHO. PB",
+          "price": 2.9,
+          "stock": 3,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "888849000456",
+          "name": "QUEST CHO. PB",
+          "price": 2.9,
+          "stock": 3,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 12.25,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761579327986",
+      "patientName": "BORCHARDT-ROBERTSON, MICHAEL",
+      "patientId": "G-64377"
+    },
+    {
+      "timestamp": "2025-10-27T15:36:18.721Z",
+      "items": [
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 32,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 32,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 32,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 3.75,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761579378721",
+      "patientName": "BEATTY, CONRAD",
+      "patientId": "L-48591"
+    },
+    {
+      "timestamp": "2025-10-27T15:37:59.573Z",
+      "items": [
+        {
+          "id": "012000011504",
+          "name": "MOUNTAIN DEW",
+          "price": 1.25,
+          "stock": 77,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "012000011504",
+          "name": "MOUNTAIN DEW",
+          "price": 1.25,
+          "stock": 77,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "012000011504",
+          "name": "MOUNTAIN DEW",
+          "price": 1.25,
+          "stock": 77,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "078000113884",
+          "name": "SUNKIST",
+          "price": 1.2,
+          "stock": 30,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "078000113884",
+          "name": "SUNKIST",
+          "price": 1.2,
+          "stock": 30,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 6.15,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761579479573",
+      "patientName": "BROWN, GAIL",
+      "patientId": "L-62018"
+    },
+    {
+      "timestamp": "2025-10-27T15:38:51.052Z",
+      "items": [
+        {
+          "id": "084114112484",
+          "name": "KETTLE CHIPS DILL PICKLE",
+          "price": 1.6,
+          "stock": 0,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "084114112484",
+          "name": "KETTLE CHIPS DILL PICKLE",
+          "price": 1.6,
+          "stock": 0,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 3.2,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761579531052",
+      "patientName": "BRADSHAW, KARMILLIAN (TIFFANY)",
+      "patientId": "L-59753"
+    },
+    {
+      "timestamp": "2025-10-27T15:40:06.003Z",
+      "items": [
+        {
+          "id": "786162002969",
+          "name": "VITAMIN WATER XXX",
+          "price": 2.15,
+          "stock": 13,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "786162002969",
+          "name": "VITAMIN WATER XXX",
+          "price": 2.15,
+          "stock": 13,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "786162002969",
+          "name": "VITAMIN WATER XXX",
+          "price": 2.15,
+          "stock": 13,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "786162002969",
+          "name": "VITAMIN WATER XXX",
+          "price": 2.15,
+          "stock": 13,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "012000011504",
+          "name": "MOUNTAIN DEW",
+          "price": 1.25,
+          "stock": 75,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "012000011504",
+          "name": "MOUNTAIN DEW",
+          "price": 1.25,
+          "stock": 75,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 11.1,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761579606003",
+      "patientName": "CHAPMAN-OWENS, AIMEE",
+      "patientId": "L-58890"
+    },
+    {
+      "timestamp": "2025-10-27T15:46:27.675Z",
+      "items": [
+        {
+          "id": "051000138033",
+          "name": "V-8 orig.",
+          "price": 2.1,
+          "stock": 18,
+          "category": "Beverage",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "051000138033",
+          "name": "V-8 orig.",
+          "price": 2.1,
+          "stock": 18,
+          "category": "Beverage",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "051000138033",
+          "name": "V-8 orig.",
+          "price": 2.1,
+          "stock": 18,
+          "category": "Beverage",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "051000138033",
+          "name": "V-8 orig.",
+          "price": 2.1,
+          "stock": 18,
+          "category": "Beverage",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 24,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 24,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 24,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 24,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "040000422082",
+          "name": "3 MUSKETEERS",
+          "price": 1.8,
+          "stock": 0,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 15.200000000000001,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761579987675",
+      "patientName": "ARNESON, MICHELLE",
+      "patientId": "L-57804"
+    },
+    {
+      "timestamp": "2025-10-27T15:48:06.778Z",
+      "items": [
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 21,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 21,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 21,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "012000011504",
+          "name": "MOUNTAIN DEW",
+          "price": 1.25,
+          "stock": 73,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "012000011504",
+          "name": "MOUNTAIN DEW",
+          "price": 1.25,
+          "stock": 73,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 6.25,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761580086778",
+      "patientName": "LUTHER, CHANTEL",
+      "patientId": "L-63446"
+    },
+    {
+      "timestamp": "2025-10-27T15:49:22.538Z",
+      "items": [
+        {
+          "id": "012000182181",
+          "name": "DIET PEPSI",
+          "price": 1.25,
+          "stock": 31,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "012000182181",
+          "name": "DIET PEPSI",
+          "price": 1.25,
+          "stock": 31,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "012000182181",
+          "name": "DIET PEPSI",
+          "price": 1.25,
+          "stock": 31,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "012000182181",
+          "name": "DIET PEPSI",
+          "price": 1.25,
+          "stock": 31,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "012000182181",
+          "name": "DIET PEPSI",
+          "price": 1.25,
+          "stock": 31,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 6.25,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761580162538",
+      "patientName": "PELTIER, HARRIET",
+      "patientId": "L-65429"
+    },
+    {
+      "timestamp": "2025-10-27T15:50:49.576Z",
+      "items": [
+        {
+          "id": "051000138033",
+          "name": "V-8 orig.",
+          "price": 2.1,
+          "stock": 14,
+          "category": "Beverage",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "051000138033",
+          "name": "V-8 orig.",
+          "price": 2.1,
+          "stock": 14,
+          "category": "Beverage",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "051000138033",
+          "name": "V-8 orig.",
+          "price": 2.1,
+          "stock": 14,
+          "category": "Beverage",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "051000138033",
+          "name": "V-8 orig.",
+          "price": 2.1,
+          "stock": 14,
+          "category": "Beverage",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "078000012804",
+          "name": "7 UP",
+          "price": 1.25,
+          "stock": 1,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 9.65,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761580249576",
+      "patientName": "WILLIS, TRINA",
+      "patientId": "L-56718"
+    },
+    {
+      "timestamp": "2025-10-27T16:07:10.112Z",
+      "items": [
+        {
+          "id": "012000182181",
+          "name": "DIET PEPSI",
+          "price": 1.25,
+          "stock": 30,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 1.25,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761581230112",
+      "patientName": "FOX, CRYSTAL",
+      "patientId": "G-64091"
+    },
+    {
+      "timestamp": "2025-10-27T16:10:05.235Z",
+      "items": [
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 17,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 17,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 17,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 17,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 5,
+      "method": "cash",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761581405236",
+      "cashPaid": 5,
+      "change": 0
+    },
+    {
+      "timestamp": "2025-10-27T16:11:46.637Z",
+      "items": [
+        {
+          "id": "012000182181",
+          "name": "DIET PEPSI",
+          "price": 1.25,
+          "stock": 28,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "605924454290",
+          "name": "MONTANA TREASURE HUCKLEBERRY",
+          "price": 1.25,
+          "stock": 19,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 2.5,
+      "method": "cash",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761581506637",
+      "cashPaid": 2.5,
+      "change": 0
+    },
+    {
+      "timestamp": "2025-10-27T16:16:43.333Z",
+      "items": [
+        {
+          "id": "049000050752",
+          "name": "POWERADE BLUE",
+          "price": 1.5,
+          "stock": 38,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "049000050752",
+          "name": "POWERADE BLUE",
+          "price": 1.5,
+          "stock": 38,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "049000050752",
+          "name": "POWERADE BLUE",
+          "price": 1.5,
+          "stock": 38,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "049000050752",
+          "name": "POWERADE BLUE",
+          "price": 1.5,
+          "stock": 38,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "049000050752",
+          "name": "POWERADE BLUE",
+          "price": 1.5,
+          "stock": 38,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "049000050752",
+          "name": "POWERADE BLUE",
+          "price": 1.5,
+          "stock": 38,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "049000050752",
+          "name": "POWERADE BLUE",
+          "price": 1.5,
+          "stock": 38,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "049000050752",
+          "name": "POWERADE BLUE",
+          "price": 1.5,
+          "stock": 38,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "810113831305",
+          "name": "BODY ARMOR LEMON LIME",
+          "price": 2,
+          "stock": 32,
+          "category": "Food",
+          "distributor": "Mile High Beverages"
+        }
+      ],
+      "total": 14,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761581803333",
+      "patientName": "COLBERT, MATTHEW",
+      "patientId": "G-62175"
+    },
+    {
+      "timestamp": "2025-10-27T16:17:43.141Z",
+      "items": [
+        {
+          "id": "099900100873",
+          "name": "BUTTERFINGER",
+          "price": 1.8,
+          "stock": 4,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 16,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 3.05,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761581863141",
+      "patientName": "BRADFORD, RHYTHAM",
+      "patientId": "G-66071"
+    },
+    {
+      "timestamp": "2025-10-27T16:20:13.940Z",
+      "items": [
+        {
+          "id": "012000182181",
+          "name": "DIET PEPSI",
+          "price": 1.25,
+          "stock": 27,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "04900005643",
+          "name": "POWERADE RED",
+          "price": 1.5,
+          "stock": 14,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "017082889638",
+          "name": "JACK LINKS ORIGINAL",
+          "price": 2.6,
+          "stock": 18,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "017082889638",
+          "name": "JACK LINKS ORIGINAL",
+          "price": 2.6,
+          "stock": 18,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 7.949999999999999,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761582013940",
+      "patientName": "WRIGHT, NANCY",
+      "patientId": "G-64288"
+    },
+    {
+      "timestamp": "2025-10-27T16:27:08.491Z",
+      "items": [
+        {
+          "id": "813694026696",
+          "name": "BAI WATERMELOM",
+          "price": 2.45,
+          "stock": 9,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "071117011456",
+          "name": "BEEF BEAN BUR.",
+          "price": 2,
+          "stock": 21,
+          "category": "Food",
+          "distributor": "Butte Produce"
+        },
+        {
+          "id": "071117011456",
+          "name": "BEEF BEAN BUR.",
+          "price": 2,
+          "stock": 21,
+          "category": "Food",
+          "distributor": "Butte Produce"
+        }
+      ],
+      "total": 6.45,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761582428491",
+      "patientName": "GIBSON, MATTHEW",
+      "patientId": "G-60570"
+    },
+    {
+      "timestamp": "2025-10-27T16:30:44.853Z",
+      "items": [
+        {
+          "id": "099900100873",
+          "name": "BUTTERFINGER",
+          "price": 1.8,
+          "stock": 3,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 15,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 3.05,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761582644853",
+      "patientName": "AUSO, BASIL",
+      "patientId": "G-65930"
+    },
+    {
+      "timestamp": "2025-10-27T16:31:36.190Z",
+      "items": [
+        {
+          "id": "040000459859",
+          "name": "DOVE DARK CHOCO",
+          "price": 1.8,
+          "stock": 2,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "012000011504",
+          "name": "MOUNTAIN DEW",
+          "price": 1.25,
+          "stock": 72,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 3.05,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761582696190",
+      "patientName": "JOHNSTON, EARL",
+      "patientId": "G-58556"
+    },
+    {
+      "timestamp": "2025-10-27T16:39:23.483Z",
+      "items": [
+        {
+          "id": "04010508",
+          "name": "SNICKER  W. ALMONDS",
+          "price": 1.8,
+          "stock": 2,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "078000113884",
+          "name": "SUNKIST",
+          "price": 1.2,
+          "stock": 29,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 3,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761583163483",
+      "patientName": "HENSON, ZACHARY",
+      "patientId": "G-64749"
+    },
+    {
+      "timestamp": "2025-10-27T16:40:12.155Z",
+      "items": [
+        {
+          "id": "012000011504",
+          "name": "MOUNTAIN DEW",
+          "price": 1.25,
+          "stock": 71,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "03424005",
+          "name": "HERSHEY MILK.CHOCOLATE",
+          "price": 1.8,
+          "stock": 17,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 3.05,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761583212155",
+      "patientName": "PANIAGUA, JOSHUA",
+      "patientId": "G-64522"
+    },
+    {
+      "timestamp": "2025-10-27T16:41:17.379Z",
+      "items": [
+        {
+          "id": "813694026696",
+          "name": "BAI WATERMELOM",
+          "price": 2.45,
+          "stock": 8,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "858176002508",
+          "name": "BODY ARMOR BLUEBERRY POM.",
+          "price": 2,
+          "stock": 21,
+          "category": "Beverage",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "888849000234",
+          "name": "Quest Double Chocolate",
+          "price": 2.9,
+          "stock": 2,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 7.35,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761583277379",
+      "patientName": "BERRINGTON, BLAKE",
+      "patientId": "G-63001"
+    },
+    {
+      "timestamp": "2025-10-27T16:42:27.174Z",
+      "items": [
+        {
+          "id": "813694026719",
+          "name": "BAI COCONUT",
+          "price": 2.45,
+          "stock": 1,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "605924454252",
+          "name": "MONTANA TREASURE VERY BERRY",
+          "price": 1.25,
+          "stock": 29,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "605924454252",
+          "name": "MONTANA TREASURE VERY BERRY",
+          "price": 1.25,
+          "stock": 29,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "071117277500",
+          "name": "BEAN/CHEESE BUR.",
+          "price": 1.75,
+          "stock": 1,
+          "category": "Food",
+          "distributor": "Butte Produce"
+        },
+        {
+          "id": "071117277500",
+          "name": "BEAN/CHEESE BUR.",
+          "price": 1.75,
+          "stock": 1,
+          "category": "Food",
+          "distributor": "Butte Produce"
+        }
+      ],
+      "total": 8.45,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761583347174",
+      "patientName": "TRACY, PATRICK",
+      "patientId": "G-37415"
+    },
+    {
+      "timestamp": "2025-10-27T16:44:10.219Z",
+      "items": [
+        {
+          "id": "012000011504",
+          "name": "MOUNTAIN DEW",
+          "price": 1.25,
+          "stock": 70,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "099900908363",
+          "name": "CRUNCH",
+          "price": 1.8,
+          "stock": 19,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 3.05,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761583450219",
+      "patientName": "PRICE, ROBERT",
+      "patientId": "G-56803"
+    },
+    {
+      "timestamp": "2025-10-27T16:44:49.900Z",
+      "items": [
+        {
+          "id": "04010508",
+          "name": "SNICKER  W. ALMONDS",
+          "price": 1.8,
+          "stock": 1,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "012000011504",
+          "name": "MOUNTAIN DEW",
+          "price": 1.25,
+          "stock": 69,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 3.05,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761583489900",
+      "patientName": "HOSEK, TANNER",
+      "patientId": "G-62488"
+    },
+    {
+      "timestamp": "2025-10-27T16:46:13.018Z",
+      "items": [
+        {
+          "id": "012000182181",
+          "name": "DIET PEPSI",
+          "price": 1.25,
+          "stock": 26,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "810113831305",
+          "name": "BODY ARMOR LEMON LIME",
+          "price": 2,
+          "stock": 31,
+          "category": "Food",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "605924454252",
+          "name": "MONTANA TREASURE VERY BERRY",
+          "price": 1.25,
+          "stock": 28,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "041570051795",
+          "name": "BLUE DIAMOND SMOKEHOUSE ALMONDS",
+          "price": 1.35,
+          "stock": 0,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 5.85,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761583573018",
+      "patientName": "MATA, JEREMY",
+      "patientId": "G-61937"
+    },
+    {
+      "timestamp": "2025-10-27T16:47:26.643Z",
+      "items": [
+        {
+          "id": "04010508",
+          "name": "SNICKER  W. ALMONDS",
+          "price": 1.8,
+          "stock": 0,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "810113831305",
+          "name": "BODY ARMOR LEMON LIME",
+          "price": 2,
+          "stock": 30,
+          "category": "Food",
+          "distributor": "Mile High Beverages"
+        }
+      ],
+      "total": 3.8,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761583646643",
+      "patientName": "COURTNAGE, PAMELA",
+      "patientId": "G-62793"
+    },
+    {
+      "timestamp": "2025-10-27T16:49:30.580Z",
+      "items": [
+        {
+          "id": "786162002983",
+          "name": "VITAMIN WATER RISE",
+          "price": 2.15,
+          "stock": 24,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "858176002270",
+          "name": "BODY ARMOR PEACH MANGO",
+          "price": 2,
+          "stock": 15,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "858176002270",
+          "name": "BODY ARMOR PEACH MANGO",
+          "price": 2,
+          "stock": 15,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "858176002508",
+          "name": "BODY ARMOR BLUEBERRY POM.",
+          "price": 2,
+          "stock": 20,
+          "category": "Beverage",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 14,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "041570110539",
+          "name": "BLUE DIAMOND SRIRACHA ALMONDS",
+          "price": 1.35,
+          "stock": 14,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "041570110539",
+          "name": "BLUE DIAMOND SRIRACHA ALMONDS",
+          "price": 1.35,
+          "stock": 14,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 12.1,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761583770580",
+      "patientName": "SZOMBATHY, HELMUTH",
+      "patientId": "G-64928"
+    },
+    {
+      "timestamp": "2025-10-27T16:50:20.998Z",
+      "items": [
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 13,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 1.25,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761583820998",
+      "patientName": "FISHER, MANUEL",
+      "patientId": "G-65388"
+    },
+    {
+      "timestamp": "2025-10-27T16:51:55.206Z",
+      "items": [
+        {
+          "id": "813694026887",
+          "name": "BAI COSTA RICA CLEMENTINE",
+          "price": 2.45,
+          "stock": 7,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "041570051795",
+          "name": "BLUE DIAMOND SMOKEHOUSE ALMONDS",
+          "price": 1.35,
+          "stock": 10,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "041570051795",
+          "name": "BLUE DIAMOND SMOKEHOUSE ALMONDS",
+          "price": 1.35,
+          "stock": 10,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 5.15,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761583915206",
+      "patientName": "PERRY, TYLER",
+      "patientId": "G-62219"
+    },
+    {
+      "timestamp": "2025-10-27T16:55:58.065Z",
+      "items": [
+        {
+          "id": "099900100873",
+          "name": "BUTTERFINGER",
+          "price": 1.8,
+          "stock": 2,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 12,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 3.05,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761584158065",
+      "patientName": "RUDE, PAUL",
+      "patientId": "G-60581"
+    },
+    {
+      "timestamp": "2025-10-27T16:57:53.626Z",
+      "items": [
+        {
+          "id": "858176002270",
+          "name": "BODY ARMOR PEACH MANGO",
+          "price": 2,
+          "stock": 13,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "858176002270",
+          "name": "BODY ARMOR PEACH MANGO",
+          "price": 2,
+          "stock": 13,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        }
+      ],
+      "total": 4,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761584273626",
+      "patientName": "HILL, THOMAS",
+      "patientId": "G-65015"
+    },
+    {
+      "timestamp": "2025-10-27T17:02:04.916Z",
+      "items": [
+        {
+          "id": "099900908363",
+          "name": "CRUNCH",
+          "price": 1.8,
+          "stock": 18,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "012000182181",
+          "name": "DIET PEPSI",
+          "price": 1.25,
+          "stock": 25,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 3.05,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761584524916",
+      "patientName": "JANZ, ROBERT",
+      "patientId": "G-65532"
+    },
+    {
+      "timestamp": "2025-10-27T17:08:08.471Z",
+      "items": [
+        {
+          "id": "858176002508",
+          "name": "BODY ARMOR BLUEBERRY POM.",
+          "price": 2,
+          "stock": 19,
+          "category": "Beverage",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 2,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761584888471",
+      "patientName": "COLBERT, MATTHEW",
+      "patientId": "G-62175"
+    },
+    {
+      "timestamp": "2025-10-27T17:29:43.384Z",
+      "items": [
+        {
+          "id": "040000004356",
+          "name": "TWIX",
+          "price": 1.8,
+          "stock": 17,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "040000004356",
+          "name": "TWIX",
+          "price": 1.8,
+          "stock": 17,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 3.6,
+      "method": "cash",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761586183384",
+      "cashPaid": 3.6,
+      "change": 0
+    },
+    {
+      "timestamp": "2025-10-28T14:33:06.345Z",
+      "items": [
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 11,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "03424005",
+          "name": "HERSHEY MILK.CHOCOLATE",
+          "price": 1.8,
+          "stock": 16,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 3.05,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761661986345",
+      "patientName": "BASTIEN SR., DENNIS",
+      "patientId": "S-65634"
+    },
+    {
+      "timestamp": "2025-10-28T14:34:11.026Z",
+      "items": [
+        {
+          "id": "040000459859",
+          "name": "DOVE DARK CHOCO",
+          "price": 1.8,
+          "stock": 1,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 1.8,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761662051027",
+      "patientName": "CALLAHAN, MICHAEL",
+      "patientId": "S-63327"
+    },
+    {
+      "timestamp": "2025-10-28T14:34:34.186Z",
+      "items": [
+        {
+          "id": "012000182181",
+          "name": "DIET PEPSI",
+          "price": 1.25,
+          "stock": 24,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "040000459859",
+          "name": "DOVE DARK CHOCO",
+          "price": 1.8,
+          "stock": 0,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 3.05,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761662074186",
+      "patientName": "HEBERLEIN, HEATHER",
+      "patientId": "S-36686"
+    },
+    {
+      "timestamp": "2025-10-28T14:35:07.379Z",
+      "items": [
+        {
+          "id": "01922101",
+          "name": "LIFE SAVER BUTTER RUM",
+          "price": 1.2,
+          "stock": 6,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "012000011504",
+          "name": "MOUNTAIN DEW",
+          "price": 1.25,
+          "stock": 68,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 2.45,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761662107379",
+      "patientName": "STRONG, TIMOTHY",
+      "patientId": "S-48985"
+    },
+    {
+      "timestamp": "2025-10-28T14:36:11.604Z",
+      "items": [
+        {
+          "id": "605924454290",
+          "name": "MONTANA TREASURE HUCKLEBERRY",
+          "price": 1.25,
+          "stock": 18,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 1.25,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761662171604",
+      "patientName": "CORCORAN, MARA",
+      "patientId": "D-62485"
+    },
+    {
+      "timestamp": "2025-10-28T14:36:34.357Z",
+      "items": [
+        {
+          "id": "810113830216",
+          "name": "BODY ARMOR DRAGON BERRY",
+          "price": 2,
+          "stock": 25,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        }
+      ],
+      "total": 2,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761662194357",
+      "patientName": "CRISS, SUSAN",
+      "patientId": "D-64386"
+    },
+    {
+      "timestamp": "2025-10-28T14:36:52.437Z",
+      "items": [
+        {
+          "id": "605924454290",
+          "name": "MONTANA TREASURE HUCKLEBERRY",
+          "price": 1.25,
+          "stock": 17,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 1.25,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761662212437",
+      "patientName": "CROUCH, JONATHAN",
+      "patientId": "D-60288"
+    },
+    {
+      "timestamp": "2025-10-28T14:37:20.445Z",
+      "items": [
+        {
+          "id": "786162002983",
+          "name": "VITAMIN WATER RISE",
+          "price": 2.15,
+          "stock": 23,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        }
+      ],
+      "total": 2.15,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761662240445",
+      "patientName": "DAWSON, DYLAN",
+      "patientId": "D-63006"
+    },
+    {
+      "timestamp": "2025-10-28T14:37:39.133Z",
+      "items": [
+        {
+          "id": "858176002270",
+          "name": "BODY ARMOR PEACH MANGO",
+          "price": 2,
+          "stock": 12,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        }
+      ],
+      "total": 2,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761662259133",
+      "patientName": "DEPUY, RACHEL",
+      "patientId": "D-65335"
+    },
+    {
+      "timestamp": "2025-10-28T14:38:23.158Z",
+      "items": [
+        {
+          "id": "786162002969",
+          "name": "VITAMIN WATER XXX",
+          "price": 2.15,
+          "stock": 13,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        }
+      ],
+      "total": 2.15,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761662303158",
+      "patientName": "KEPLER, CHRISTOPHER",
+      "patientId": "D-61949"
+    },
+    {
+      "timestamp": "2025-10-28T14:40:15.952Z",
+      "items": [
+        {
+          "id": "813694026887",
+          "name": "BAI COSTA RICA CLEMENTINE",
+          "price": 2.45,
+          "stock": 6,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 2.45,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761662415952",
+      "patientName": "COLBERT, MATTHEW",
+      "patientId": "G-62175"
+    },
+    {
+      "timestamp": "2025-10-28T14:40:47.617Z",
+      "items": [
+        {
+          "id": "813694026658",
+          "name": "BAI BLUEBERRY",
+          "price": 2.45,
+          "stock": 8,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 2.45,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761662447617",
+      "patientName": "BORCHARDT-ROBERTSON, MICHAEL",
+      "patientId": "G-64377"
+    },
+    {
+      "timestamp": "2025-10-29T15:12:58.534Z",
+      "items": [
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 10,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "03424005",
+          "name": "HERSHEY MILK.CHOCOLATE",
+          "price": 1.8,
+          "stock": 51,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        }
+      ],
+      "total": 3.05,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761750778534",
+      "patientName": "BASTIEN SR., DENNIS",
+      "patientId": "S-65634"
+    },
+    {
+      "timestamp": "2025-10-29T15:14:33.307Z",
+      "items": [
+        {
+          "id": "040000459859",
+          "name": "DOVE DARK CHOCO",
+          "price": 1.8,
+          "stock": 109,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        }
+      ],
+      "total": 1.8,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761750873307",
+      "patientName": "CALLAHAN, MICHAEL",
+      "patientId": "S-63327"
+    },
+    {
+      "timestamp": "2025-10-29T15:15:32.724Z",
+      "items": [
+        {
+          "id": "012000182181",
+          "name": "DIET PEPSI",
+          "price": 1.25,
+          "stock": 23,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "040000459859",
+          "name": "DOVE DARK CHOCO",
+          "price": 1.8,
+          "stock": 108,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        }
+      ],
+      "total": 3.05,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761750932724",
+      "patientName": "HEBERLEIN, HEATHER",
+      "patientId": "S-36686"
+    },
+    {
+      "timestamp": "2025-10-29T15:16:10.437Z",
+      "items": [
+        {
+          "id": "012000011504",
+          "name": "MOUNTAIN DEW",
+          "price": 1.25,
+          "stock": 67,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "01922101",
+          "name": "LIFE SAVER BUTTER RUM",
+          "price": 1.2,
+          "stock": 45,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        }
+      ],
+      "total": 2.45,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761750970437",
+      "patientName": "STRONG, TIMOTHY",
+      "patientId": "S-48985"
+    },
+    {
+      "timestamp": "2025-10-29T15:17:50.457Z",
+      "items": [
+        {
+          "id": "813694026658",
+          "name": "BAI BLUEBERRY",
+          "price": 2.45,
+          "stock": 7,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 2.45,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761751070457",
+      "patientName": "BORCHARDT-ROBERTSON, MICHAEL",
+      "patientId": "G-64377"
+    },
+    {
+      "timestamp": "2025-10-29T15:19:26.459Z",
+      "items": [
+        {
+          "id": "813694026696",
+          "name": "BAI WATERMELOM",
+          "price": 2.45,
+          "stock": 7,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 2.45,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761751166459",
+      "patientName": "COLBERT, MATTHEW",
+      "patientId": "G-62175"
+    },
+    {
+      "timestamp": "2025-10-29T15:24:48.286Z",
+      "items": [
+        {
+          "id": "012345678912",
+          "name": "Coffee/ Donut",
+          "price": 5,
+          "stock": 998,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761751488286",
+      "patientName": "BERGMAN, JONAH",
+      "patientId": "D-62117"
+    },
+    {
+      "timestamp": "2025-10-29T15:25:48.720Z",
+      "items": [
+        {
+          "id": "012345678967",
+          "name": "Hot Cocoa / Italian Soda",
+          "price": 2.5,
+          "stock": 1005,
+          "category": "Food",
+          "distributor": "Walmart",
+          "vendorPrice": 4.99
+        },
+        {
+          "id": "012345678929",
+          "name": "Donut",
+          "price": 1.5,
+          "stock": 999,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 4,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761751548720",
+      "patientName": "CORCORAN, MARA",
+      "patientId": "D-62485"
+    },
+    {
+      "timestamp": "2025-10-29T15:26:10.067Z",
+      "items": [
+        {
+          "id": "012345678912",
+          "name": "Coffee/ Donut",
+          "price": 5,
+          "stock": 997,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761751570067",
+      "patientName": "CRISS, SUSAN",
+      "patientId": "D-64386"
+    },
+    {
+      "timestamp": "2025-10-29T15:26:29.714Z",
+      "items": [
+        {
+          "id": "012345678912",
+          "name": "Coffee/ Donut",
+          "price": 5,
+          "stock": 996,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761751589714",
+      "patientName": "CROUCH, JONATHAN",
+      "patientId": "D-60288"
+    },
+    {
+      "timestamp": "2025-10-29T15:26:52.450Z",
+      "items": [
+        {
+          "id": "012345678912",
+          "name": "Coffee/ Donut",
+          "price": 5,
+          "stock": 995,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761751612450",
+      "patientName": "DAWSON, DYLAN",
+      "patientId": "D-63006"
+    },
+    {
+      "timestamp": "2025-10-29T15:28:28.288Z",
+      "items": [
+        {
+          "id": "012345678912",
+          "name": "Coffee/ Donut",
+          "price": 5,
+          "stock": 994,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761751708288",
+      "patientName": "DORFMAN, ISAIAH",
+      "patientId": "D-64435"
+    },
+    {
+      "timestamp": "2025-10-29T15:28:57.463Z",
+      "items": [
+        {
+          "id": "012345678912",
+          "name": "Coffee/ Donut",
+          "price": 5,
+          "stock": 993,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761751737463",
+      "patientName": "GARDIPE, LEANNAH",
+      "patientId": "D-65683"
+    },
+    {
+      "timestamp": "2025-10-29T15:29:20.816Z",
+      "items": [
+        {
+          "id": "012345678912",
+          "name": "Coffee/ Donut",
+          "price": 5,
+          "stock": 992,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761751760816",
+      "patientName": "GIRARD JR., RICHARD",
+      "patientId": "D-58952"
+    },
+    {
+      "timestamp": "2025-10-29T15:29:41.816Z",
+      "items": [
+        {
+          "id": "012345678912",
+          "name": "Coffee/ Donut",
+          "price": 5,
+          "stock": 991,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761751781816",
+      "patientName": "HUMPHREYS, JULIE",
+      "patientId": "D-65481"
+    },
+    {
+      "timestamp": "2025-10-29T15:31:00.115Z",
+      "items": [
+        {
+          "id": "012345678912",
+          "name": "Coffee/ Donut",
+          "price": 5,
+          "stock": 990,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761751860115",
+      "patientName": "JARVIS, SAICY",
+      "patientId": "D-66284"
+    },
+    {
+      "timestamp": "2025-10-29T15:31:26.900Z",
+      "items": [
+        {
+          "id": "012345678929",
+          "name": "Donut",
+          "price": 1.5,
+          "stock": 998,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 1.5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761751886900",
+      "patientName": "KAPLAN, MICHAL",
+      "patientId": "D-53540"
+    },
+    {
+      "timestamp": "2025-10-29T15:32:05.380Z",
+      "items": [
+        {
+          "id": "012345678912",
+          "name": "Coffee/ Donut",
+          "price": 5,
+          "stock": 989,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761751925380",
+      "patientName": "KARPIAK, CURTIS",
+      "patientId": "D-66092"
+    },
+    {
+      "timestamp": "2025-10-29T15:32:25.191Z",
+      "items": [
+        {
+          "id": "012345678912",
+          "name": "Coffee/ Donut",
+          "price": 5,
+          "stock": 988,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761751945191",
+      "patientName": "KEPLER, CHRISTOPHER",
+      "patientId": "D-61949"
+    },
+    {
+      "timestamp": "2025-10-29T15:32:46.670Z",
+      "items": [
+        {
+          "id": "012345678912",
+          "name": "Coffee/ Donut",
+          "price": 5,
+          "stock": 987,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761751966670",
+      "patientName": "LESCANTZ, ELIZABETH",
+      "patientId": "D-66162"
+    },
+    {
+      "timestamp": "2025-10-29T15:33:12.271Z",
+      "items": [
+        {
+          "id": "012345678912",
+          "name": "Coffee/ Donut",
+          "price": 5,
+          "stock": 986,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761751992271",
+      "patientName": "MECREDY, JOHN",
+      "patientId": "D-64910"
+    },
+    {
+      "timestamp": "2025-10-29T15:33:32.496Z",
+      "items": [
+        {
+          "id": "012345678912",
+          "name": "Coffee/ Donut",
+          "price": 5,
+          "stock": 985,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761752012496",
+      "patientName": "PAPIN, BEAU",
+      "patientId": "D-64962"
+    },
+    {
+      "timestamp": "2025-10-29T15:33:55.000Z",
+      "items": [
+        {
+          "id": "012345678912",
+          "name": "Coffee/ Donut",
+          "price": 5,
+          "stock": 984,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761752035000",
+      "patientName": "PROVENZA, JOHN",
+      "patientId": "D-65351"
+    },
+    {
+      "timestamp": "2025-10-29T15:34:19.337Z",
+      "items": [
+        {
+          "id": "012345678912",
+          "name": "Coffee/ Donut",
+          "price": 5,
+          "stock": 983,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761752059337",
+      "patientName": "SALINAS, JAVIER",
+      "patientId": "D-62580"
+    },
+    {
+      "timestamp": "2025-10-29T15:34:51.497Z",
+      "items": [
+        {
+          "id": "012345678912",
+          "name": "Coffee/ Donut",
+          "price": 5,
+          "stock": 982,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761752091497",
+      "patientName": "SCHLEPP, STEVEN",
+      "patientId": "D-63618"
+    },
+    {
+      "timestamp": "2025-10-29T15:35:17.962Z",
+      "items": [
+        {
+          "id": "012345678905",
+          "name": "Coffee or Tea",
+          "price": 3.5,
+          "stock": 996,
+          "category": "Beverage",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 3.5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761752117962",
+      "patientName": "SPENCER, TIMOTHY",
+      "patientId": "D-57746"
+    },
+    {
+      "timestamp": "2025-10-29T15:35:37.931Z",
+      "items": [
+        {
+          "id": "012345678912",
+          "name": "Coffee/ Donut",
+          "price": 5,
+          "stock": 981,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761752137931",
+      "patientName": "THIBEAULT, CLAY",
+      "patientId": "D-65355"
+    },
+    {
+      "timestamp": "2025-10-29T15:35:55.324Z",
+      "items": [
+        {
+          "id": "012345678912",
+          "name": "Coffee/ Donut",
+          "price": 5,
+          "stock": 980,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761752155324",
+      "patientName": "THONNEY-WAHL, SKYLER",
+      "patientId": "D-65146"
+    },
+    {
+      "timestamp": "2025-10-29T15:36:22.773Z",
+      "items": [
+        {
+          "id": "012345678912",
+          "name": "Coffee/ Donut",
+          "price": 5,
+          "stock": 979,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761752182773",
+      "patientName": "TOMBRINK, DANIEL",
+      "patientId": "D-63157"
+    },
+    {
+      "timestamp": "2025-10-29T15:36:41.286Z",
+      "items": [
+        {
+          "id": "012345678912",
+          "name": "Coffee/ Donut",
+          "price": 5,
+          "stock": 978,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761752201286",
+      "patientName": "WALKER, THERESA",
+      "patientId": "D-56970"
+    },
+    {
+      "timestamp": "2025-10-29T15:37:06.261Z",
+      "items": [
+        {
+          "id": "012345678912",
+          "name": "Coffee/ Donut",
+          "price": 5,
+          "stock": 977,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761752226261",
+      "patientName": "WILLIAMS, BRADLEY",
+      "patientId": "D-62074"
+    },
+    {
+      "timestamp": "2025-10-29T15:53:06.401Z",
+      "items": [
+        {
+          "id": "012345678943",
+          "name": "Poptart",
+          "price": 2,
+          "vendorPrice": null,
+          "stock": 999,
+          "caseSize": 1,
+          "category": "Food",
+          "distributor": "Walmart"
+        },
+        {
+          "id": "012345678905",
+          "name": "Coffee or Tea",
+          "price": 3.5,
+          "stock": 995,
+          "category": "Beverage",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 5.5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761753186401",
+      "patientName": "DEPUY, RACHEL",
+      "patientId": "D-65335"
+    },
+    {
+      "timestamp": "2025-10-29T16:00:44.022Z",
+      "items": [
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 9,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "040000424314",
+          "name": "SNICKERS",
+          "price": 1.8,
+          "stock": 47,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null,
+          "unitsPerCase": 1
+        }
+      ],
+      "total": 3.05,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761753644022",
+      "patientName": "MICONE, DAVID",
+      "patientId": "G-65658"
+    },
+    {
+      "timestamp": "2025-10-29T16:02:59.841Z",
+      "items": [
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 8,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "02284509",
+          "name": "extra bub gum",
+          "price": 1.8,
+          "vendorPrice": null,
+          "stock": 19,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "022000292780",
+          "name": "extra pink lemonade",
+          "price": 1.8,
+          "vendorPrice": null,
+          "stock": 19,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "02283801",
+          "name": "extra watermelon gum",
+          "price": 1.8,
+          "vendorPrice": null,
+          "stock": 18,
+          "category": "Food",
+          "distributor": "Walmart"
+        },
+        {
+          "id": "040000459859",
+          "name": "DOVE DARK CHOCO",
+          "price": 1.8,
+          "stock": 107,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "03424500",
+          "name": "HERSHEY DARK",
+          "price": 1.8,
+          "stock": 49,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "03424102",
+          "name": "Hershey almonds",
+          "price": 1.8,
+          "vendorPrice": null,
+          "stock": 35,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 12.05,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761753779841",
+      "patientName": "BERGMAN, JONAH",
+      "patientId": "D-62117"
+    },
+    {
+      "timestamp": "2025-10-29T16:13:20.979Z",
+      "items": [
+        {
+          "id": "012000011504",
+          "name": "MOUNTAIN DEW",
+          "price": 1.25,
+          "stock": 67,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "077975028049",
+          "name": "VEGGIE CRISP",
+          "price": 1.45,
+          "vendorPrice": null,
+          "stock": 14,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "077975028049",
+          "name": "VEGGIE CRISP",
+          "price": 1.45,
+          "vendorPrice": null,
+          "stock": 14,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "040000004356",
+          "name": "TWIX",
+          "price": 1.8,
+          "stock": 16,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "073390000141",
+          "name": "MINTOS-CINN.",
+          "price": 1.5,
+          "vendorPrice": null,
+          "stock": 19,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "unitsPerCase": 1
+        }
+      ],
+      "total": 7.45,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761754400979",
+      "patientName": "CORCORAN, MARA",
+      "patientId": "D-62485"
+    },
+    {
+      "timestamp": "2025-10-29T16:14:54.492Z",
+      "items": [
+        {
+          "id": "012000011504",
+          "name": "MOUNTAIN DEW",
+          "price": 1.25,
+          "stock": 66,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "022000292780",
+          "name": "extra pink lemonade",
+          "price": 1.8,
+          "vendorPrice": null,
+          "stock": 19,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "02284509",
+          "name": "extra bub gum",
+          "price": 1.8,
+          "vendorPrice": null,
+          "stock": 19,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "077975028049",
+          "name": "VEGGIE CRISP",
+          "price": 1.45,
+          "vendorPrice": null,
+          "stock": 13,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "099900100873",
+          "name": "BUTTERFINGER",
+          "price": 1.8,
+          "stock": 1,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "026200463780",
+          "name": "DAVID PUMKIN SEEDS",
+          "price": 4.3,
+          "vendorPrice": null,
+          "stock": 11,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 12.399999999999999,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761754494492",
+      "patientName": "CRISS, SUSAN",
+      "patientId": "D-64386"
+    },
+    {
+      "timestamp": "2025-10-29T16:17:53.632Z",
+      "items": [
+        {
+          "id": "605924454290",
+          "name": "MONTANA TREASURE HUCKLEBERRY",
+          "price": 1.25,
+          "stock": 16,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "022000005144",
+          "name": "5 RAIN GUM",
+          "price": 2.3,
+          "vendorPrice": null,
+          "stock": 27,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "022000005144",
+          "name": "5 RAIN GUM",
+          "price": 2.3,
+          "vendorPrice": null,
+          "stock": 27,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "022000005144",
+          "name": "5 RAIN GUM",
+          "price": 2.3,
+          "vendorPrice": null,
+          "stock": 27,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "017082889669",
+          "name": "JACK LINKS TERIYAKI",
+          "price": 2.6,
+          "vendorPrice": null,
+          "stock": 23,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "03424500",
+          "name": "HERSHEY DARK",
+          "price": 1.8,
+          "stock": 47,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "03424500",
+          "name": "HERSHEY DARK",
+          "price": 1.8,
+          "stock": 47,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "03424500",
+          "name": "HERSHEY DARK",
+          "price": 1.8,
+          "stock": 47,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "01284332",
+          "name": "AA BATTERIES SOLD 4 AT A TIME",
+          "price": 1,
+          "stock": 181,
+          "category": "Personal Care"
+        },
+        {
+          "id": "815195014677",
+          "name": "SHAMPOO",
+          "price": 1.65,
+          "stock": 24,
+          "category": "Personal Care",
+          "distributor": "Dollar Tree"
+        }
+      ],
+      "total": 18.799999999999997,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761754673632",
+      "patientName": "CROUCH, JONATHAN",
+      "patientId": "D-60288"
+    },
+    {
+      "timestamp": "2025-10-29T16:19:16.378Z",
+      "items": [
+        {
+          "id": "012000011504",
+          "name": "MOUNTAIN DEW",
+          "price": 1.25,
+          "stock": 65,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "040000459859",
+          "name": "DOVE DARK CHOCO",
+          "price": 1.8,
+          "stock": 108,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "040000459859",
+          "name": "DOVE DARK CHOCO",
+          "price": 1.8,
+          "stock": 108,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "03424500",
+          "name": "HERSHEY DARK",
+          "price": 1.8,
+          "stock": 45,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "03424500",
+          "name": "HERSHEY DARK",
+          "price": 1.8,
+          "stock": 45,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "099900100873",
+          "name": "BUTTERFINGER",
+          "price": 1.8,
+          "stock": 0,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 10.25,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761754756378",
+      "patientName": "DAWSON, DYLAN",
+      "patientId": "D-63006"
+    },
+    {
+      "timestamp": "2025-10-29T16:21:03.028Z",
+      "items": [
+        {
+          "id": "813694026658",
+          "name": "BAI BLUEBERRY",
+          "price": 2.45,
+          "stock": 7,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "02284004",
+          "name": "extra Winter fresh gum",
+          "price": 1.8,
+          "stock": 9,
+          "category": "Food",
+          "distributor": "Walmart",
+          "vendorPrice": null
+        },
+        {
+          "id": "041570110232",
+          "name": "BLUE DIAMOND LIGHTLY SALTED ALMONDS",
+          "price": 1.35,
+          "stock": 11,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "040000459859",
+          "name": "DOVE DARK CHOCO",
+          "price": 1.8,
+          "stock": 107,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "029000022157",
+          "name": "PLANTER HEAT NUTS",
+          "price": 0.5,
+          "stock": 36,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "077975028049",
+          "name": "VEGGIE CRISP",
+          "price": 1.45,
+          "vendorPrice": null,
+          "stock": 12,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 9.35,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761754863028",
+      "patientName": "DEPUY, RACHEL",
+      "patientId": "D-65335"
+    },
+    {
+      "timestamp": "2025-10-29T16:22:36.488Z",
+      "items": [
+        {
+          "id": "029000022133",
+          "name": "PLANTERS HONEY R. NUTS",
+          "price": 0.5,
+          "stock": 17,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "029000022133",
+          "name": "PLANTERS HONEY R. NUTS",
+          "price": 0.5,
+          "stock": 17,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "029000022133",
+          "name": "PLANTERS HONEY R. NUTS",
+          "price": 0.5,
+          "stock": 17,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "029000022133",
+          "name": "PLANTERS HONEY R. NUTS",
+          "price": 0.5,
+          "stock": 17,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "029000022133",
+          "name": "PLANTERS HONEY R. NUTS",
+          "price": 0.5,
+          "stock": 17,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "029000022133",
+          "name": "PLANTERS HONEY R. NUTS",
+          "price": 0.5,
+          "stock": 17,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "029000022133",
+          "name": "PLANTERS HONEY R. NUTS",
+          "price": 0.5,
+          "stock": 17,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        }
+      ],
+      "total": 3.5,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761754956488",
+      "patientName": "DORFMAN, ISAIAH",
+      "patientId": "D-64435"
+    },
+    {
+      "timestamp": "2025-10-29T16:24:01.913Z",
+      "items": [
+        {
+          "id": "012000011504",
+          "name": "MOUNTAIN DEW",
+          "price": 1.25,
+          "stock": 64,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "040000424314",
+          "name": "SNICKERS",
+          "price": 1.8,
+          "stock": 47,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null,
+          "unitsPerCase": 1
+        }
+      ],
+      "total": 3.05,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761755041913",
+      "patientName": "GIRARD JR., RICHARD",
+      "patientId": "D-58952"
+    },
+    {
+      "timestamp": "2025-10-29T16:25:25.099Z",
+      "items": [
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 10,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "03438600",
+          "name": "REESES TAKE 5",
+          "price": 1.8,
+          "stock": 0,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 3.05,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761755125099",
+      "patientName": "HUMPHREYS, JULIE",
+      "patientId": "D-65481"
+    },
+    {
+      "timestamp": "2025-10-29T16:26:28.748Z",
+      "items": [
+        {
+          "id": "012000011504",
+          "name": "MOUNTAIN DEW",
+          "price": 1.25,
+          "stock": 63,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 1.25,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761755188748",
+      "patientName": "KAPLAN, MICHAL",
+      "patientId": "D-53540"
+    },
+    {
+      "timestamp": "2025-10-29T16:28:02.559Z",
+      "items": [
+        {
+          "id": "02284509",
+          "name": "extra bub gum",
+          "price": 1.8,
+          "vendorPrice": null,
+          "stock": 18,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "040000459859",
+          "name": "DOVE DARK CHOCO",
+          "price": 1.8,
+          "stock": 106,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "077975028049",
+          "name": "VEGGIE CRISP",
+          "price": 1.45,
+          "vendorPrice": null,
+          "stock": 11,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "03424500",
+          "name": "HERSHEY DARK",
+          "price": 1.8,
+          "stock": 43,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "03424500",
+          "name": "HERSHEY DARK",
+          "price": 1.8,
+          "stock": 43,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "041570051795",
+          "name": "BLUE DIAMOND SMOKEHOUSE ALMONDS",
+          "price": 1.35,
+          "stock": 8,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "041570051795",
+          "name": "BLUE DIAMOND SMOKEHOUSE ALMONDS",
+          "price": 1.35,
+          "stock": 8,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 11.35,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761755282559",
+      "patientName": "JARVIS, SAICY",
+      "patientId": "D-66284"
+    },
+    {
+      "timestamp": "2025-10-29T16:29:27.865Z",
+      "items": [
+        {
+          "id": "012000011504",
+          "name": "MOUNTAIN DEW",
+          "price": 1.25,
+          "stock": 62,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "040000459859",
+          "name": "DOVE DARK CHOCO",
+          "price": 1.8,
+          "stock": 105,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "03424102",
+          "name": "Hershey almonds",
+          "price": 1.8,
+          "vendorPrice": null,
+          "stock": 35,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "040000004356",
+          "name": "TWIX",
+          "price": 1.8,
+          "stock": 15,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "03424500",
+          "name": "HERSHEY DARK",
+          "price": 1.8,
+          "stock": 40,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "03424500",
+          "name": "HERSHEY DARK",
+          "price": 1.8,
+          "stock": 40,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "03424500",
+          "name": "HERSHEY DARK",
+          "price": 1.8,
+          "stock": 40,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        }
+      ],
+      "total": 12.05,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761755367865",
+      "patientName": "KEPLER, CHRISTOPHER",
+      "patientId": "D-61949"
+    },
+    {
+      "timestamp": "2025-10-29T16:30:53.114Z",
+      "items": [
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 9,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "02289805",
+          "name": "extra polar ice",
+          "price": 1.8,
+          "vendorPrice": null,
+          "stock": 19,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "01922101",
+          "name": "LIFE SAVER BUTTER RUM",
+          "price": 1.2,
+          "stock": 45,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "073390000141",
+          "name": "MINTOS-CINN.",
+          "price": 1.5,
+          "vendorPrice": null,
+          "stock": 18,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "unitsPerCase": 1
+        },
+        {
+          "id": "040000459859",
+          "name": "DOVE DARK CHOCO",
+          "price": 1.8,
+          "stock": 103,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "040000459859",
+          "name": "DOVE DARK CHOCO",
+          "price": 1.8,
+          "stock": 103,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "040000422068",
+          "name": "MILKYWAY",
+          "price": 1.8,
+          "vendorPrice": null,
+          "stock": 35,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "unitsPerCase": 1
+        }
+      ],
+      "total": 11.15,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761755453114",
+      "patientName": "LESCANTZ, ELIZABETH",
+      "patientId": "D-66162"
+    },
+    {
+      "timestamp": "2025-10-29T16:33:11.973Z",
+      "items": [
+        {
+          "id": "813694026658",
+          "name": "BAI BLUEBERRY",
+          "price": 2.45,
+          "stock": 6,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "040000459859",
+          "name": "DOVE DARK CHOCO",
+          "price": 1.8,
+          "stock": 102,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "03444009",
+          "name": "REESES P CUP",
+          "price": 1.8,
+          "vendorPrice": null,
+          "stock": 35,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "073390000141",
+          "name": "MINTOS-CINN.",
+          "price": 1.5,
+          "vendorPrice": null,
+          "stock": 17,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "unitsPerCase": 1
+        }
+      ],
+      "total": 7.55,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761755591973",
+      "patientName": "MIMBS, CYRUS",
+      "patientId": "D-65393"
+    },
+    {
+      "timestamp": "2025-10-29T16:34:06.910Z",
+      "items": [
+        {
+          "id": "012000011504",
+          "name": "MOUNTAIN DEW",
+          "price": 1.25,
+          "stock": 61,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "040000004356",
+          "name": "TWIX",
+          "price": 1.8,
+          "stock": 14,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 3.05,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761755646910",
+      "patientName": "PAPIN, BEAU",
+      "patientId": "D-64962"
+    },
+    {
+      "timestamp": "2025-10-29T16:35:27.313Z",
+      "items": [
+        {
+          "id": "046838074394",
+          "name": "HEADPHONES",
+          "price": 9.95,
+          "stock": 16,
+          "category": "Personal Care"
+        }
+      ],
+      "total": 9.95,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761755727313",
+      "patientName": "PEDERSON, JORDAN",
+      "patientId": "D-65240"
+    },
+    {
+      "timestamp": "2025-10-29T16:37:07.290Z",
+      "items": [
+        {
+          "id": "03424500",
+          "name": "HERSHEY DARK",
+          "price": 1.8,
+          "stock": 37,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "03424500",
+          "name": "HERSHEY DARK",
+          "price": 1.8,
+          "stock": 37,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "03424500",
+          "name": "HERSHEY DARK",
+          "price": 1.8,
+          "stock": 37,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "040000459859",
+          "name": "DOVE DARK CHOCO",
+          "price": 1.8,
+          "stock": 99,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "040000459859",
+          "name": "DOVE DARK CHOCO",
+          "price": 1.8,
+          "stock": 99,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "040000459859",
+          "name": "DOVE DARK CHOCO",
+          "price": 1.8,
+          "stock": 99,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "040000422068",
+          "name": "MILKYWAY",
+          "price": 1.8,
+          "vendorPrice": null,
+          "stock": 34,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "unitsPerCase": 1
+        },
+        {
+          "id": "012000011504",
+          "name": "MOUNTAIN DEW",
+          "price": 1.25,
+          "stock": 60,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 13.850000000000001,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761755827290",
+      "patientName": "PROVENZA, JOHN",
+      "patientId": "D-65351"
+    },
+    {
+      "timestamp": "2025-10-29T16:38:36.228Z",
+      "items": [
+        {
+          "id": "858176002270",
+          "name": "BODY ARMOR PEACH MANGO",
+          "price": 2,
+          "stock": 11,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "041570110232",
+          "name": "BLUE DIAMOND LIGHTLY SALTED ALMONDS",
+          "price": 1.35,
+          "stock": 10,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "029000022133",
+          "name": "PLANTERS HONEY R. NUTS",
+          "price": 0.5,
+          "stock": 16,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "03424500",
+          "name": "HERSHEY DARK",
+          "price": 1.8,
+          "stock": 36,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "01284332",
+          "name": "AA BATTERIES SOLD 4 AT A TIME",
+          "price": 1,
+          "stock": 179,
+          "category": "Personal Care"
+        },
+        {
+          "id": "01284332",
+          "name": "AA BATTERIES SOLD 4 AT A TIME",
+          "price": 1,
+          "stock": 179,
+          "category": "Personal Care"
+        }
+      ],
+      "total": 7.65,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761755916228",
+      "patientName": "SALINAS, JAVIER",
+      "patientId": "D-62580"
+    },
+    {
+      "timestamp": "2025-10-29T16:41:57.425Z",
+      "items": [
+        {
+          "id": "012000011504",
+          "name": "MOUNTAIN DEW",
+          "price": 1.25,
+          "stock": 59,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "02243405",
+          "name": "LIFE SAVER 5 FLAVOR",
+          "price": 1.2,
+          "stock": 34,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "02243405",
+          "name": "LIFE SAVER 5 FLAVOR",
+          "price": 1.2,
+          "stock": 34,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "02243405",
+          "name": "LIFE SAVER 5 FLAVOR",
+          "price": 1.2,
+          "stock": 34,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "03438600",
+          "name": "REESES TAKE 5",
+          "price": 1.8,
+          "vendorPrice": null,
+          "stock": 17,
+          "caseSize": 1,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "077975028049",
+          "name": "VEGGIE CRISP",
+          "price": 1.45,
+          "vendorPrice": null,
+          "stock": 9,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "077975028049",
+          "name": "VEGGIE CRISP",
+          "price": 1.45,
+          "vendorPrice": null,
+          "stock": 9,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 9.549999999999999,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761756117425",
+      "patientName": "SCHLEPP, STEVEN",
+      "patientId": "D-63618"
+    },
+    {
+      "timestamp": "2025-10-29T16:43:55.819Z",
+      "items": [
+        {
+          "id": "046838074394",
+          "name": "HEADPHONES",
+          "price": 9.95,
+          "stock": 15,
+          "category": "Personal Care"
+        },
+        {
+          "id": "810112515442",
+          "name": "DEODORANT",
+          "price": 2,
+          "stock": 5,
+          "category": "Personal Care",
+          "distributor": "Dollar Tree"
+        },
+        {
+          "id": "029000022157",
+          "name": "PLANTER HEAT NUTS",
+          "price": 0.5,
+          "stock": 31,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "029000022157",
+          "name": "PLANTER HEAT NUTS",
+          "price": 0.5,
+          "stock": 31,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "029000022157",
+          "name": "PLANTER HEAT NUTS",
+          "price": 0.5,
+          "stock": 31,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "029000022157",
+          "name": "PLANTER HEAT NUTS",
+          "price": 0.5,
+          "stock": 31,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "029000022157",
+          "name": "PLANTER HEAT NUTS",
+          "price": 0.5,
+          "stock": 31,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        }
+      ],
+      "total": 14.45,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761756235819",
+      "patientName": "THIBEAULT, CLAY",
+      "patientId": "D-65355"
+    },
+    {
+      "timestamp": "2025-10-29T16:45:23.742Z",
+      "items": [
+        {
+          "id": "022000005144",
+          "name": "5 RAIN GUM",
+          "price": 2.3,
+          "vendorPrice": null,
+          "stock": 25,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "022000005144",
+          "name": "5 RAIN GUM",
+          "price": 2.3,
+          "vendorPrice": null,
+          "stock": 25,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "02284004",
+          "name": "extra Winter fresh gum",
+          "price": 1.8,
+          "stock": 8,
+          "category": "Food",
+          "distributor": "Walmart",
+          "vendorPrice": null
+        },
+        {
+          "id": "02289902",
+          "name": "extra spearmint",
+          "price": 1.8,
+          "vendorPrice": null,
+          "stock": 9,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "02283801",
+          "name": "extra watermelon gum",
+          "price": 1.8,
+          "vendorPrice": null,
+          "stock": 18,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 10,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761756323742",
+      "patientName": "TOMBRINK, DANIEL",
+      "patientId": "D-63157"
+    },
+    {
+      "timestamp": "2025-10-29T16:47:25.503Z",
+      "items": [
+        {
+          "id": "810113830216",
+          "name": "BODY ARMOR DRAGON BERRY",
+          "price": 2,
+          "stock": 24,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "040000459859",
+          "name": "DOVE DARK CHOCO",
+          "price": 1.8,
+          "stock": 97,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "040000459859",
+          "name": "DOVE DARK CHOCO",
+          "price": 1.8,
+          "stock": 97,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "03424500",
+          "name": "HERSHEY DARK",
+          "price": 1.8,
+          "stock": 34,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "03424500",
+          "name": "HERSHEY DARK",
+          "price": 1.8,
+          "stock": 34,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "077975028049",
+          "name": "VEGGIE CRISP",
+          "price": 1.45,
+          "vendorPrice": null,
+          "stock": 7,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "077975028049",
+          "name": "VEGGIE CRISP",
+          "price": 1.45,
+          "vendorPrice": null,
+          "stock": 7,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 12.099999999999998,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761756445503",
+      "patientName": "WALKER, THERESA",
+      "patientId": "D-56970"
+    },
+    {
+      "timestamp": "2025-10-29T17:00:00.302Z",
+      "items": [
+        {
+          "id": "049508252139",
+          "name": "PRETZELS-HONEY MUSTARD",
+          "price": 1.7,
+          "vendorPrice": null,
+          "stock": 6,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 1.7,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761757200302",
+      "patientName": "COLBERT, MATTHEW",
+      "patientId": "G-62175"
+    },
+    {
+      "timestamp": "2025-10-29T17:10:18.987Z",
+      "items": [
+        {
+          "id": "012345678912",
+          "name": "Coffee/ Donut",
+          "price": 5,
+          "stock": 998,
+          "category": "Food",
+          "distributor": "Walmart"
+        }
+      ],
+      "total": 5,
+      "method": "account",
+      "location": "Resident Council",
+      "purchaseNumber": "PN1761757818987",
+      "patientName": "WILLIAMS, BRADLEY",
+      "patientId": "D-62074"
+    },
+    {
+      "timestamp": "2025-10-30T14:20:34.838Z",
+      "items": [
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 82,
+          "category": "Food",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 72,
+          "vendorPrice": 0
+        },
+        {
+          "id": "03424005",
+          "name": "HERSHEY MILK.CHOCOLATE",
+          "price": 1.8,
+          "stock": 51,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        }
+      ],
+      "total": 3.05,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761834034838",
+      "patientName": "BASTIEN SR., DENNIS",
+      "patientId": "S-65634"
+    },
+    {
+      "timestamp": "2025-10-30T14:21:00.391Z",
+      "items": [
+        {
+          "id": "040000459859",
+          "name": "DOVE DARK CHOCO",
+          "price": 1.8,
+          "stock": 109,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        }
+      ],
+      "total": 1.8,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761834060391",
+      "patientName": "CALLAHAN, MICHAEL",
+      "patientId": "S-63327"
+    },
+    {
+      "timestamp": "2025-10-30T14:21:32.428Z",
+      "items": [
+        {
+          "id": "012000182181",
+          "name": "DIET PEPSI",
+          "price": 1.25,
+          "stock": 47,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 24,
+          "vendorPrice": 0
+        },
+        {
+          "id": "040000459859",
+          "name": "DOVE DARK CHOCO",
+          "price": 1.8,
+          "stock": 108,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        }
+      ],
+      "total": 3.05,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761834092428",
+      "patientName": "HEBERLEIN, HEATHER",
+      "patientId": "S-36686"
+    },
+    {
+      "timestamp": "2025-10-30T14:22:01.726Z",
+      "items": [
+        {
+          "id": "012000011504",
+          "name": "MOUNTAIN DEW",
+          "price": 1.25,
+          "stock": 67,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "01922101",
+          "name": "LIFE SAVER BUTTER RUM",
+          "price": 1.2,
+          "stock": 45,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        }
+      ],
+      "total": 2.45,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761834121726",
+      "patientName": "STRONG, TIMOTHY",
+      "patientId": "S-48985"
+    },
+    {
+      "timestamp": "2025-10-30T14:22:56.257Z",
+      "items": [
+        {
+          "id": "605924454290",
+          "name": "MONTANA TREASURE HUCKLEBERRY",
+          "price": 1.25,
+          "stock": 16,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 1.25,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761834176257",
+      "patientName": "CORCORAN, MARA",
+      "patientId": "D-62485"
+    },
+    {
+      "timestamp": "2025-10-30T14:23:16.825Z",
+      "items": [
+        {
+          "id": "810113830216",
+          "name": "BODY ARMOR DRAGON BERRY",
+          "price": 2,
+          "stock": 24,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        }
+      ],
+      "total": 2,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761834196825",
+      "patientName": "CRISS, SUSAN",
+      "patientId": "D-64386"
+    },
+    {
+      "timestamp": "2025-10-30T14:24:02.068Z",
+      "items": [
+        {
+          "id": "605924454283",
+          "name": "MONTNA TREASURE CHERRY",
+          "price": 1.25,
+          "stock": 11,
+          "category": "Food",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 12,
+          "vendorPrice": 0
+        }
+      ],
+      "total": 1.25,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761834242068",
+      "patientName": "CROUCH, JONATHAN",
+      "patientId": "D-60288"
+    },
+    {
+      "timestamp": "2025-10-30T14:24:22.564Z",
+      "items": [
+        {
+          "id": "786162002983",
+          "name": "VITAMIN WATER RISE",
+          "price": 2.15,
+          "stock": 22,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        }
+      ],
+      "total": 2.15,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761834262564",
+      "patientName": "DAWSON, DYLAN",
+      "patientId": "D-63006"
+    },
+    {
+      "timestamp": "2025-10-30T14:24:59.648Z",
+      "items": [
+        {
+          "id": "858176002270",
+          "name": "BODY ARMOR PEACH MANGO",
+          "price": 2,
+          "stock": 11,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        }
+      ],
+      "total": 2,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761834299648",
+      "patientName": "DEPUY, RACHEL",
+      "patientId": "D-65335"
+    },
+    {
+      "timestamp": "2025-10-30T14:25:20.534Z",
+      "items": [
+        {
+          "id": "786162002969",
+          "name": "VITAMIN WATER XXX",
+          "price": 2.15,
+          "stock": 12,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        }
+      ],
+      "total": 2.15,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761834320534",
+      "patientName": "KEPLER, CHRISTOPHER",
+      "patientId": "D-61949"
+    },
+    {
+      "timestamp": "2025-10-30T14:25:48.837Z",
+      "items": [
+        {
+          "id": "858176002270",
+          "name": "BODY ARMOR PEACH MANGO",
+          "price": 2,
+          "stock": 10,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        }
+      ],
+      "total": 2,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761834348837",
+      "patientName": "SALINAS, JAVIER",
+      "patientId": "D-62580"
+    },
+    {
+      "timestamp": "2025-10-30T14:26:10.980Z",
+      "items": [
+        {
+          "id": "810113830216",
+          "name": "BODY ARMOR DRAGON BERRY",
+          "price": 2,
+          "stock": 23,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        }
+      ],
+      "total": 2,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761834370980",
+      "patientName": "WALKER, THERESA",
+      "patientId": "D-56970"
+    },
+    {
+      "timestamp": "2025-10-30T14:29:41.381Z",
+      "items": [
+        {
+          "id": "815195014677",
+          "name": "SHAMPOO",
+          "price": 1.65,
+          "stock": 24,
+          "category": "Personal Care",
+          "distributor": "Dollar Tree"
+        },
+        {
+          "id": "084114115881",
+          "name": "KETTLE CHIPS JALAPENO",
+          "price": 1.6,
+          "stock": 11,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "084114115447",
+          "name": "KETTLE CHIPS-BBQ",
+          "price": 1.6,
+          "vendorPrice": null,
+          "stock": 5,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "051943144245",
+          "name": "TILAMOOK JAL. JERKY",
+          "price": 1.7,
+          "vendorPrice": null,
+          "stock": 23,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "017082889669",
+          "name": "JACK LINKS TERIYAKI",
+          "price": 2.6,
+          "vendorPrice": null,
+          "stock": 22,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "017082889669",
+          "name": "JACK LINKS TERIYAKI",
+          "price": 2.6,
+          "vendorPrice": null,
+          "stock": 22,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "605924454283",
+          "name": "MONTNA TREASURE CHERRY",
+          "price": 1.25,
+          "stock": 10,
+          "category": "Food",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 12,
+          "vendorPrice": 0
+        },
+        {
+          "id": "858176002270",
+          "name": "BODY ARMOR PEACH MANGO",
+          "price": 2,
+          "stock": 9,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "810113831305",
+          "name": "BODY ARMOR LEMON LIME",
+          "price": 2,
+          "stock": 29,
+          "category": "Food",
+          "distributor": "Mile High Beverages"
+        }
+      ],
+      "total": 17,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761834581381",
+      "patientName": "ROSS, SEAN",
+      "patientId": "F-66283"
+    },
+    {
+      "timestamp": "2025-10-30T14:31:36.300Z",
+      "items": [
+        {
+          "id": "815195014677",
+          "name": "SHAMPOO",
+          "price": 1.65,
+          "stock": 23,
+          "category": "Personal Care",
+          "distributor": "Dollar Tree"
+        },
+        {
+          "id": "722252160195",
+          "name": "CLIF PEANUT BUTTER BANANA",
+          "price": 2.5,
+          "stock": 1,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "722252160195",
+          "name": "CLIF PEANUT BUTTER BANANA",
+          "price": 2.5,
+          "stock": 1,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "888849005956",
+          "name": "QUEST-B.D. CAKE",
+          "price": 2.9,
+          "vendorPrice": null,
+          "stock": 11,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "026200463780",
+          "name": "DAVID PUMKIN SEEDS",
+          "price": 4.3,
+          "vendorPrice": null,
+          "stock": 10,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "026200463780",
+          "name": "DAVID PUMKIN SEEDS",
+          "price": 4.3,
+          "vendorPrice": null,
+          "stock": 10,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        }
+      ],
+      "total": 18.150000000000002,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761834696300",
+      "patientName": "SKINNER, STEVEN",
+      "patientId": "F-64528"
+    },
+    {
+      "timestamp": "2025-10-30T14:33:58.209Z",
+      "items": [
+        {
+          "id": "888849011308",
+          "name": "QUEST P.B. CUPS",
+          "price": 2.9,
+          "vendorPrice": null,
+          "stock": 23,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "605924454306",
+          "name": "MONTANATREASURE GRAPE",
+          "price": 1.25,
+          "stock": 25,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 12,
+          "vendorPrice": 0
+        },
+        {
+          "id": "605924454306",
+          "name": "MONTANATREASURE GRAPE",
+          "price": 1.25,
+          "stock": 25,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 12,
+          "vendorPrice": 0
+        },
+        {
+          "id": "858176002270",
+          "name": "BODY ARMOR PEACH MANGO",
+          "price": 2,
+          "stock": 4,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "858176002270",
+          "name": "BODY ARMOR PEACH MANGO",
+          "price": 2,
+          "stock": 4,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "858176002270",
+          "name": "BODY ARMOR PEACH MANGO",
+          "price": 2,
+          "stock": 4,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "858176002270",
+          "name": "BODY ARMOR PEACH MANGO",
+          "price": 2,
+          "stock": 4,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        },
+        {
+          "id": "858176002270",
+          "name": "BODY ARMOR PEACH MANGO",
+          "price": 2,
+          "stock": 4,
+          "category": "Beverage",
+          "distributor": "Mile High Beverages"
+        }
+      ],
+      "total": 15.4,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761834838209",
+      "patientName": "ROUFLEY, THOMAS",
+      "patientId": "F-65620"
+    },
+    {
+      "timestamp": "2025-10-30T14:37:26.625Z",
+      "items": [
+        {
+          "id": "815195014677",
+          "name": "SHAMPOO",
+          "price": 1.65,
+          "stock": 22,
+          "category": "Personal Care",
+          "distributor": "Dollar Tree"
+        },
+        {
+          "id": "01922101",
+          "name": "LIFE SAVER BUTTER RUM",
+          "price": 1.2,
+          "stock": 44,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "02243405",
+          "name": "LIFE SAVER 5 FLAVOR",
+          "price": 1.2,
+          "stock": 36,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "01284536",
+          "name": "TRIPLE A BATTERIES SOLD 4 AT A TIME",
+          "price": 1,
+          "stock": 53,
+          "category": "Personal Care"
+        },
+        {
+          "id": "605924454283",
+          "name": "MONTNA TREASURE CHERRY",
+          "price": 1.25,
+          "stock": 9,
+          "category": "Food",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 12,
+          "vendorPrice": 0
+        },
+        {
+          "id": "605924454306",
+          "name": "MONTANATREASURE GRAPE",
+          "price": 1.25,
+          "stock": 24,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 12,
+          "vendorPrice": 0
+        },
+        {
+          "id": "605924454290",
+          "name": "MONTANA TREASURE HUCKLEBERRY",
+          "price": 1.25,
+          "stock": 14,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "605924454290",
+          "name": "MONTANA TREASURE HUCKLEBERRY",
+          "price": 1.25,
+          "stock": 14,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "088908375024",
+          "name": "PUZZLE BOOK",
+          "price": 1.5,
+          "stock": 7,
+          "category": "Personal Care",
+          "distributor": "Dollar Tree"
+        }
+      ],
+      "total": 11.55,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761835046625",
+      "patientName": "DUMONTIER JR., STEVEN L.",
+      "patientId": "F-61310"
+    },
+    {
+      "timestamp": "2025-10-30T14:41:06.987Z",
+      "items": [
+        {
+          "id": "02243405",
+          "name": "LIFE SAVER 5 FLAVOR",
+          "price": 1.2,
+          "stock": 32,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "02243405",
+          "name": "LIFE SAVER 5 FLAVOR",
+          "price": 1.2,
+          "stock": 32,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "02243405",
+          "name": "LIFE SAVER 5 FLAVOR",
+          "price": 1.2,
+          "stock": 32,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "02243405",
+          "name": "LIFE SAVER 5 FLAVOR",
+          "price": 1.2,
+          "stock": 32,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "605924454283",
+          "name": "MONTNA TREASURE CHERRY",
+          "price": 1.25,
+          "stock": 2,
+          "category": "Food",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 12,
+          "vendorPrice": 0
+        },
+        {
+          "id": "605924454283",
+          "name": "MONTNA TREASURE CHERRY",
+          "price": 1.25,
+          "stock": 2,
+          "category": "Food",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 12,
+          "vendorPrice": 0
+        },
+        {
+          "id": "605924454283",
+          "name": "MONTNA TREASURE CHERRY",
+          "price": 1.25,
+          "stock": 2,
+          "category": "Food",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 12,
+          "vendorPrice": 0
+        },
+        {
+          "id": "605924454283",
+          "name": "MONTNA TREASURE CHERRY",
+          "price": 1.25,
+          "stock": 2,
+          "category": "Food",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 12,
+          "vendorPrice": 0
+        },
+        {
+          "id": "605924454283",
+          "name": "MONTNA TREASURE CHERRY",
+          "price": 1.25,
+          "stock": 2,
+          "category": "Food",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 12,
+          "vendorPrice": 0
+        },
+        {
+          "id": "605924454283",
+          "name": "MONTNA TREASURE CHERRY",
+          "price": 1.25,
+          "stock": 2,
+          "category": "Food",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 12,
+          "vendorPrice": 0
+        },
+        {
+          "id": "605924454283",
+          "name": "MONTNA TREASURE CHERRY",
+          "price": 1.25,
+          "stock": 2,
+          "category": "Food",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 12,
+          "vendorPrice": 0
+        }
+      ],
+      "total": 13.55,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761835266987",
+      "patientName": "JACKSON, AARON",
+      "patientId": "F-59096"
+    },
+    {
+      "timestamp": "2025-10-30T14:43:24.883Z",
+      "items": [
+        {
+          "id": "017082889690",
+          "name": "JACK LINKS PEPP.",
+          "price": 1.6,
+          "stock": 1,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "017082889690",
+          "name": "JACK LINKS PEPP.",
+          "price": 1.6,
+          "stock": 1,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "017082889690",
+          "name": "JACK LINKS PEPP.",
+          "price": 1.6,
+          "stock": 1,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "029000022133",
+          "name": "PLANTERS HONEY R. NUTS",
+          "price": 0.5,
+          "stock": 19,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "029000022133",
+          "name": "PLANTERS HONEY R. NUTS",
+          "price": 0.5,
+          "stock": 19,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "029000022133",
+          "name": "PLANTERS HONEY R. NUTS",
+          "price": 0.5,
+          "stock": 19,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "029000022133",
+          "name": "PLANTERS HONEY R. NUTS",
+          "price": 0.5,
+          "stock": 19,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "029000022133",
+          "name": "PLANTERS HONEY R. NUTS",
+          "price": 0.5,
+          "stock": 19,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null
+        },
+        {
+          "id": "605924454306",
+          "name": "MONTANATREASURE GRAPE",
+          "price": 1.25,
+          "stock": 20,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 12,
+          "vendorPrice": 0
+        },
+        {
+          "id": "605924454306",
+          "name": "MONTANATREASURE GRAPE",
+          "price": 1.25,
+          "stock": 20,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 12,
+          "vendorPrice": 0
+        },
+        {
+          "id": "605924454306",
+          "name": "MONTANATREASURE GRAPE",
+          "price": 1.25,
+          "stock": 20,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 12,
+          "vendorPrice": 0
+        },
+        {
+          "id": "605924454306",
+          "name": "MONTANATREASURE GRAPE",
+          "price": 1.25,
+          "stock": 20,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 12,
+          "vendorPrice": 0
+        }
+      ],
+      "total": 12.3,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761835404883",
+      "patientName": "NESPER, COLE",
+      "patientId": "F-65788"
+    },
+    {
+      "timestamp": "2025-10-30T14:45:47.419Z",
+      "items": [
+        {
+          "id": "051943244235",
+          "name": "TILLAMOOK HUNTERS S.",
+          "price": 1.7,
+          "stock": 26,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "722252101204",
+          "name": "CLIF CRUNCHY PB",
+          "price": 2.5,
+          "stock": 10,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "888849005956",
+          "name": "QUEST-B.D. CAKE",
+          "price": 2.9,
+          "vendorPrice": null,
+          "stock": 10,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "888849006038",
+          "name": "QUEST PB COOKIE",
+          "price": 2.9,
+          "stock": 4,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "605924454252",
+          "name": "MONTANA TREASURE VERY BERRY",
+          "price": 1.25,
+          "stock": 26,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "605924454252",
+          "name": "MONTANA TREASURE VERY BERRY",
+          "price": 1.25,
+          "stock": 26,
+          "category": "Food",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "605924454306",
+          "name": "MONTANATREASURE GRAPE",
+          "price": 1.25,
+          "stock": 15,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 12,
+          "vendorPrice": 0
+        },
+        {
+          "id": "605924454306",
+          "name": "MONTANATREASURE GRAPE",
+          "price": 1.25,
+          "stock": 15,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 12,
+          "vendorPrice": 0
+        },
+        {
+          "id": "605924454306",
+          "name": "MONTANATREASURE GRAPE",
+          "price": 1.25,
+          "stock": 15,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 12,
+          "vendorPrice": 0
+        },
+        {
+          "id": "605924454306",
+          "name": "MONTANATREASURE GRAPE",
+          "price": 1.25,
+          "stock": 15,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 12,
+          "vendorPrice": 0
+        },
+        {
+          "id": "605924454306",
+          "name": "MONTANATREASURE GRAPE",
+          "price": 1.25,
+          "stock": 15,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 12,
+          "vendorPrice": 0
+        }
+      ],
+      "total": 18.75,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761835547419",
+      "patientName": "MCCLENAHAN, ROBERT",
+      "patientId": "F-65859"
+    },
+    {
+      "timestamp": "2025-10-30T14:48:06.631Z",
+      "items": [
+        {
+          "id": "012000182181",
+          "name": "DIET PEPSI",
+          "price": 1.25,
+          "stock": 46,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 24,
+          "vendorPrice": 0
+        }
+      ],
+      "total": 1.25,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761835686631",
+      "patientName": "COLBERT, MATTHEW",
+      "patientId": "G-62175"
+    },
+    {
+      "timestamp": "2025-10-30T14:49:02.699Z",
+      "items": [
+        {
+          "id": "040000424314",
+          "name": "SNICKERS",
+          "price": 1.8,
+          "stock": 47,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "vendorPrice": null,
+          "unitsPerCase": 1
+        },
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 81,
+          "category": "Food",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 72,
+          "vendorPrice": 0
+        }
+      ],
+      "total": 3.05,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761835742699",
+      "patientName": "MICONE, DAVID",
+      "patientId": "G-65658"
+    },
+    {
+      "timestamp": "2025-10-30T14:50:04.143Z",
+      "items": [
+        {
+          "id": "813694026658",
+          "name": "BAI BLUEBERRY",
+          "price": 2.45,
+          "stock": 7,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        }
+      ],
+      "total": 2.45,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761835804143",
+      "patientName": "BORCHARDT-ROBERTSON, MICHAEL",
+      "patientId": "G-64377"
+    },
+    {
+      "timestamp": "2025-10-30T14:55:15.026Z",
+      "items": [
+        {
+          "id": "049508252139",
+          "name": "PRETZELS-HONEY MUSTARD",
+          "price": 1.7,
+          "vendorPrice": null,
+          "stock": 3,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "049508252139",
+          "name": "PRETZELS-HONEY MUSTARD",
+          "price": 1.7,
+          "vendorPrice": null,
+          "stock": 3,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "049508252139",
+          "name": "PRETZELS-HONEY MUSTARD",
+          "price": 1.7,
+          "vendorPrice": null,
+          "stock": 3,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 80,
+          "category": "Food",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 72,
+          "vendorPrice": 0
+        },
+        {
+          "id": "605924454269",
+          "name": "MONTANA TREASURE LEMON LIME",
+          "price": 1.25,
+          "stock": 20,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling"
+        },
+        {
+          "id": "024100114238",
+          "name": "CHEEZIT SNAPPED DC.",
+          "price": 2.5,
+          "vendorPrice": null,
+          "stock": 5,
+          "category": "Food",
+          "distributor": "Sheehan Majestic"
+        },
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 80,
+          "category": "Food",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 72,
+          "vendorPrice": 0
+        },
+        {
+          "id": "012000011535",
+          "name": "PEPSI",
+          "price": 1.25,
+          "stock": 80,
+          "category": "Food",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 72,
+          "vendorPrice": 0
+        }
+      ],
+      "total": 12.6,
+      "method": "cash",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761836115026",
+      "cashPaid": 12.6,
+      "change": 0
+    },
+    {
+      "timestamp": "2025-10-30T16:19:34.415Z",
+      "items": [
+        {
+          "id": "073390000141",
+          "name": "MINTOS-CINN.",
+          "price": 1.5,
+          "vendorPrice": null,
+          "stock": 19,
+          "category": "Food",
+          "distributor": "Sheehan Majestic",
+          "unitsPerCase": 1,
+          "caseSize": 1
+        },
+        {
+          "id": "012000182181",
+          "name": "DIET PEPSI",
+          "price": 1.25,
+          "stock": 47,
+          "category": "Beverage",
+          "distributor": "Harrington's Bottling",
+          "caseSize": 24,
+          "vendorPrice": 0
+        },
+        {
+          "id": "815195014677",
+          "name": "SHAMPOO",
+          "price": 1.65,
+          "stock": 24,
+          "category": "Personal Care",
+          "distributor": "Dollar Tree"
+        }
+      ],
+      "total": 4.4,
+      "method": "account",
+      "location": "Canteen",
+      "purchaseNumber": "PN1761841174415",
+      "patientName": "WRIGHT, NANCY",
+      "patientId": "G-64288"
+    }
+  ],
+  "voidedSales": []
+}
